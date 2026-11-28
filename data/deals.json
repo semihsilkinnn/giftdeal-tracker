@@ -1,8 +1,683 @@
 {
-  "updated": "2026-11-28T17:36:03.920937+00:00",
+  "updated": "2026-11-28T23:42:58.388497+00:00",
   "successful_feeds": 2,
   "feeds_total": 2,
   "deals": [
+    {
+      "title": "Hands-free UWB, Apple Home Key, Matter over Thread, more headline Aqara’s $200 U400 smart lock (Reg. $270)",
+      "url": "https://9to5toys.com/2026/11/27/aqara-uwb-smart-lock-u400/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 200.0,
+      "published": "Fri, 27 Nov 2026 16:02:26 +0000",
+      "seen": "2026-11-28T23:42:58.388429+00:00"
+    },
+    {
+      "title": "Now less: Titanium Apple Watch Ultra band with tool-free resizing hits $59.50",
+      "url": "https://9to5toys.com/2026/11/27/finestone-titanium-link-apple-watch-band/",
+      "source": "9to5Toys",
+      "category": "Saat",
+      "price": 59.5,
+      "published": "Fri, 27 Nov 2026 16:10:01 +0000",
+      "seen": "2026-11-28T23:42:58.388397+00:00"
+    },
+    {
+      "title": "Titanium magnetic clasp, textured nylon, more headline Aulumu’s C03 Apple Watch band at $48 (Reg. $60)",
+      "url": "https://9to5toys.com/2026/11/27/aulumu-c03-titanium-nylon-apple-watch-band/",
+      "source": "9to5Toys",
+      "category": "Saat",
+      "price": 48.0,
+      "published": "Fri, 27 Nov 2026 16:18:54 +0000",
+      "seen": "2026-11-28T23:42:58.388384+00:00"
+    },
+    {
+      "title": "You don’t need a ton of space or cash for this $80 electric standing desk (Reg. $120)",
+      "url": "https://9to5toys.com/2026/11/27/huanuo-electric-standing-desk/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 80.0,
+      "published": "Fri, 27 Nov 2026 16:23:47 +0000",
+      "seen": "2026-11-28T23:42:58.388367+00:00"
+    },
+    {
+      "title": "Lenovo has one of the best Snapdragon X2 Plus Copilot+ PC Black Friday deals right now at a whopping $700 off",
+      "url": "https://9to5toys.com/2026/11/27/one-of-the-best-snapdragon-x2-plus-copilot-pc-black-friday-deals-at-700-off/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 700.0,
+      "published": "Fri, 27 Nov 2026 16:25:53 +0000",
+      "seen": "2026-11-28T23:42:58.388337+00:00"
+    },
+    {
+      "title": "Ditch the dongle with this Acer braided 4K60 USB-C to HDMI cable, now only $10",
+      "url": "https://9to5toys.com/2026/11/27/acer-4k-usb-c-hdmi-cable/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 10.0,
+      "published": "Fri, 27 Nov 2026 16:26:55 +0000",
+      "seen": "2026-11-28T23:42:58.388310+00:00"
+    },
+    {
+      "title": "Velotric brings back lowest prices in final Black Friday sale phase: Fold 1 Plus e-bike at $1,199, more from $1,099",
+      "url": "https://9to5toys.com/2026/11/27/velotric-black-friday-fold-1-plus-e-bike-more-from-1099/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 1199.0,
+      "published": "Fri, 27 Nov 2026 16:31:14 +0000",
+      "seen": "2026-11-28T23:42:58.388278+00:00"
+    },
+    {
+      "title": "Amazon’s Black Friday beauty deals include medicube, LANEIGE, Dyson, Shark & more from $10 (Up to 53% off)",
+      "url": "https://9to5toys.com/2026/11/27/skincare-and-hair-care-deals/",
+      "source": "9to5Toys",
+      "category": "Kozmetik",
+      "price": 10.0,
+      "published": "Fri, 27 Nov 2026 16:39:23 +0000",
+      "seen": "2026-11-28T23:42:58.388251+00:00"
+    },
+    {
+      "title": "Amazon Black Friday: ‘Today’s Big Deals’ feature Apple, Beats, OURA, Nespresso & more up to 65% off",
+      "url": "https://9to5toys.com/2026/11/27/electronic-devices-and-accessories-deals/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": null,
+      "published": "Fri, 27 Nov 2026 16:56:20 +0000",
+      "seen": "2026-11-28T23:42:58.388219+00:00"
+    },
+    {
+      "title": "New Apple TV 4K costs $300, but you can spend $280 less with Amazon’s latest Fire TV 4K Stick (67% off)",
+      "url": "https://9to5toys.com/2026/11/27/amazon-fire-tv-stick-4k-bf/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 300.0,
+      "published": "Fri, 27 Nov 2026 17:07:58 +0000",
+      "seen": "2026-11-28T23:42:58.388187+00:00"
+    },
+    {
+      "title": "Ember’s new dishwasher-safe Smart Mug 3 just hit a new Black Friday low at $95 (Save $55)",
+      "url": "https://9to5toys.com/2026/11/27/ember-dishwasher-safe-smart-mug-3-new-black-friday-low/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 95.0,
+      "published": "Fri, 27 Nov 2026 17:10:54 +0000",
+      "seen": "2026-11-28T23:42:58.388157+00:00"
+    },
+    {
+      "title": "Massive Black Friday deal knocks nearly 60% off Amazon Echo Dot Max smart speaker: $50 (Reg. $120)",
+      "url": "https://9to5toys.com/2026/11/27/amazon-echo-dot-max/",
+      "source": "9to5Toys",
+      "category": "Elektronik",
+      "price": 50.0,
+      "published": "Fri, 27 Nov 2026 17:16:55 +0000",
+      "seen": "2026-11-28T23:42:58.388127+00:00"
+    },
+    {
+      "title": "Amazon’s all-new Echo Time smart clock is a whopping $100 off for Black Friday (New low, 50% off)",
+      "url": "https://9to5toys.com/2026/11/27/amazon-echo-time-smart-clock/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 100.0,
+      "published": "Fri, 27 Nov 2026 17:25:52 +0000",
+      "seen": "2026-11-28T23:42:58.388102+00:00"
+    },
+    {
+      "title": "Official Black Friday Apple Watch deals: Series 12 $100 off, Ultra 4 $150 off, more from $179 (All-time lows)",
+      "url": "https://9to5toys.com/2026/11/27/official-black-friday-apple-watch-deals/",
+      "source": "9to5Toys",
+      "category": "Saat",
+      "price": 100.0,
+      "published": "Fri, 27 Nov 2026 17:31:46 +0000",
+      "seen": "2026-11-28T23:42:58.388072+00:00"
+    },
+    {
+      "title": "Pick up Amazon’s latest Alexa Digital Photo Frame for Black Friday at lowest prices from $115",
+      "url": "https://9to5toys.com/2026/11/27/amazon-alexa-digital-photo-frame/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 115.0,
+      "published": "Fri, 27 Nov 2026 17:31:47 +0000",
+      "seen": "2026-11-28T23:42:58.388057+00:00"
+    },
+    {
+      "title": "Yozma’s IN 10 Pro electric dirt bike bundle just got better at exclusive new $1,471 low ($977 off), more from $854",
+      "url": "https://9to5toys.com/2026/11/27/yozma-in-10-pro-electric-dirt-bike-exclusive/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 1471.0,
+      "published": "Fri, 27 Nov 2026 17:50:17 +0000",
+      "seen": "2026-11-28T23:42:58.388025+00:00"
+    },
+    {
+      "title": "Score $15 in FREE Amazon credit with Apple gift card purchases during Black Friday",
+      "url": "https://9to5toys.com/2026/11/27/free-amazon-credit-apple-gift-card-black-friday/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 15.0,
+      "published": "Fri, 27 Nov 2026 17:53:44 +0000",
+      "seen": "2026-11-28T23:42:58.387990+00:00"
+    },
+    {
+      "title": "CeraVe’s popular peptide night cream is a perfect stocking stuffer at just $11 for Black Friday",
+      "url": "https://9to5toys.com/2026/11/27/cerave-night-cream-peptides-niacinamide/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 11.0,
+      "published": "Fri, 27 Nov 2026 17:59:48 +0000",
+      "seen": "2026-11-28T23:42:58.387962+00:00"
+    },
+    {
+      "title": "Rare Black Friday SanDisk storage deals now live: SSDs, microSD cards, more from just $13 (Up to 46% off)",
+      "url": "https://9to5toys.com/2026/11/27/sandisk-memory-card-storage-deals-black-friday/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 13.0,
+      "published": "Fri, 27 Nov 2026 18:09:46 +0000",
+      "seen": "2026-11-28T23:42:58.387928+00:00"
+    },
+    {
+      "title": "Samsung’s 165Hz M9 OLED Smart Monitor hits Amazon low for Black Friday at $420 off, more from $180",
+      "url": "https://9to5toys.com/2026/11/27/samsung-165hz-m9-oled-smart-monitor-hits-amazon-low-black-friday/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 420.0,
+      "published": "Fri, 27 Nov 2026 18:49:15 +0000",
+      "seen": "2026-11-28T23:42:58.387895+00:00"
+    },
+    {
+      "title": "Gift the kids some tech: New Amazon Android tablets now at least $100 off",
+      "url": "https://9to5toys.com/2026/11/27/amazon-kids-tablet-8-inch/",
+      "source": "9to5Toys",
+      "category": "Elektronik",
+      "price": 100.0,
+      "published": "Fri, 27 Nov 2026 18:49:26 +0000",
+      "seen": "2026-11-28T23:42:58.387860+00:00"
+    },
+    {
+      "title": "Run Ethernet to your workshop with 200 feet of outdoor Cat 6 cable at $28.50 (Save 35%)",
+      "url": "https://9to5toys.com/2026/11/27/gearit-200-foot-outdoor-cat6-ethernet-cable/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 28.5,
+      "published": "Fri, 27 Nov 2026 19:02:59 +0000",
+      "seen": "2026-11-28T23:42:58.387817+00:00"
+    },
+    {
+      "title": "Add this 4K dash cam to your ride without breaking the bank, now $69.50 (Reg. $100)",
+      "url": "https://9to5toys.com/2026/11/27/rexing-v1-4k-dash-cam/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 69.5,
+      "published": "Fri, 27 Nov 2026 19:10:45 +0000",
+      "seen": "2026-11-28T23:42:58.387786+00:00"
+    },
+    {
+      "title": "Bring classic iMac G3 vibes to your Mac mini workstation for just $21 this Black Friday",
+      "url": "https://9to5toys.com/2026/11/27/spigen-mac-mini-transparent-case-black-friday/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 21.0,
+      "published": "Fri, 27 Nov 2026 19:12:01 +0000",
+      "seen": "2026-11-28T23:42:58.387760+00:00"
+    },
+    {
+      "title": "My everyday lunch just got more affordable with Huel Black Edition at $48 for 17 meals (Reg. $60)",
+      "url": "https://9to5toys.com/2026/11/27/huel-black-edition-protein-powder/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 48.0,
+      "published": "Fri, 27 Nov 2026 19:13:50 +0000",
+      "seen": "2026-11-28T23:42:58.387731+00:00"
+    },
+    {
+      "title": "Google Play Black Friday deals: Loads of Android games and apps on sale today",
+      "url": "https://9to5toys.com/2026/11/27/google-play-black-friday-deals/",
+      "source": "9to5Toys",
+      "category": "Saat",
+      "price": null,
+      "published": "Fri, 27 Nov 2026 19:16:35 +0000",
+      "seen": "2026-11-28T23:42:58.387700+00:00"
+    },
+    {
+      "title": "Casper’s breathable Element queen memory foam mattress is now 34% off at $426, more sizes from $320",
+      "url": "https://9to5toys.com/2026/11/27/casper-element-queen-memory-foam-mattress/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 426.0,
+      "published": "Fri, 27 Nov 2026 19:18:34 +0000",
+      "seen": "2026-11-28T23:42:58.387686+00:00"
+    },
+    {
+      "title": "Rare Black Friday deal hits Pokémon Pokopia on Nintendo Switch 2",
+      "url": "https://9to5toys.com/2026/11/27/pokemon-pokopia-nintendo-switch-2/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": null,
+      "published": "Fri, 27 Nov 2026 19:29:47 +0000",
+      "seen": "2026-11-28T23:42:58.387653+00:00"
+    },
+    {
+      "title": "Amazon’s Black Friday supplement deals start at just $11: Up to 33% off Thorne Research, Vital Proteins, more",
+      "url": "https://9to5toys.com/2026/11/27/dietary-supplements-and-collagen-deals/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 11.0,
+      "published": "Fri, 27 Nov 2026 20:05:14 +0000",
+      "seen": "2026-11-28T23:42:58.387624+00:00"
+    },
+    {
+      "title": "Here are the 20 most popular Black Friday Steals, cash in from $9",
+      "url": "https://9to5toys.com/2026/11/27/top-20-black-friday-steals/",
+      "source": "9to5Toys",
+      "category": "Oyuncak",
+      "price": 9.0,
+      "published": "Fri, 27 Nov 2026 20:36:18 +0000",
+      "seen": "2026-11-28T23:42:58.387593+00:00"
+    },
+    {
+      "title": "In My Cart: Here’s the gear we are scoring in the Best Buy Black Friday sale today",
+      "url": "https://9to5toys.com/2026/11/27/gear-we-buying-best-buy-black-friday-sale/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": null,
+      "published": "Fri, 27 Nov 2026 21:09:12 +0000",
+      "seen": "2026-11-28T23:42:58.387578+00:00"
+    },
+    {
+      "title": "EcoFlow’s official Black Friday Sale cuts up to 52% off power stations + bonus savings – all starting from $459",
+      "url": "https://9to5toys.com/2026/11/27/ecoflow-official-black-friday-sale-power-stations-from-459/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 459.0,
+      "published": "Fri, 27 Nov 2026 21:18:59 +0000",
+      "seen": "2026-11-28T23:42:58.387550+00:00"
+    },
+    {
+      "title": "Black Friday Green Deals hub 2026: EVs, power stations, tools, appliances, and more",
+      "url": "https://9to5toys.com/2026/11/27/thanksgiving-green-deals-hub-2026-evs-power-stations-tools-appliances-and-more/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": null,
+      "published": "Fri, 27 Nov 2026 21:19:45 +0000",
+      "seen": "2026-11-28T23:42:58.387517+00:00"
+    },
+    {
+      "title": "Here’s all the deals In My Cart for Black Friday: Yozma e-dirt bike, Anker 5kWh power station, Govee floor lamps, LEGO, more",
+      "url": "https://9to5toys.com/2026/11/27/in-my-cart-black-friday-yozma-e-dirt-bike-anker-5kwh-power-station-govee-floor-lamps-lego-more/",
+      "source": "9to5Toys",
+      "category": "Oyuncak",
+      "price": null,
+      "published": "Fri, 27 Nov 2026 21:20:09 +0000",
+      "seen": "2026-11-28T23:42:58.387489+00:00"
+    },
+    {
+      "title": "In My Cart: Here are the Amazon Black Friday deals we are buying for ourselves",
+      "url": "https://9to5toys.com/2026/11/27/we-buying-amazon-black-friday-deals/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": null,
+      "published": "Fri, 27 Nov 2026 21:47:07 +0000",
+      "seen": "2026-11-28T23:42:58.387473+00:00"
+    },
+    {
+      "title": "Last Call – Amazon’s 2026 main event Black Friday sale ends soon: Get in there before the deals are gone",
+      "url": "https://9to5toys.com/2026/11/27/amazon-2026-main-event-black-friday-sale-ends-soon/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": null,
+      "published": "Sat, 28 Nov 2026 01:00:00 +0000",
+      "seen": "2026-11-28T23:42:58.387440+00:00"
+    },
+    {
+      "title": "STILL LIVE: Anker official Black Friday deals up to 50% off: Nano chargers, Qi2.2 power banks, more from just $8",
+      "url": "https://9to5toys.com/2026/11/28/anker-official-black-friday-deals-now-live-at-up-to-50-off/",
+      "source": "9to5Toys",
+      "category": "Elektronik",
+      "price": 8.0,
+      "published": "Sat, 28 Nov 2026 08:02:00 +0000",
+      "seen": "2026-11-28T23:42:58.387395+00:00"
+    },
+    {
+      "title": "STILL LIVE: Crazy Black Friday MacBook deals on M6 MacBook Pro $250 off, M5 Air $400 off, PROLED, more",
+      "url": "https://9to5toys.com/2026/11/28/black-friday-macbook-deals-m6-pro-m5-air-proled/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 250.0,
+      "published": "Sat, 28 Nov 2026 08:05:00 +0000",
+      "seen": "2026-11-28T23:42:58.387367+00:00"
+    },
+    {
+      "title": "Amazon Cyber Monday weekend sale now live! Best Black Friday deals still live, up to 50% off ‘must-have’ gifts, more",
+      "url": "https://9to5toys.com/2026/11/28/amazon-cyber-monday-weekend-sale-now-live/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": null,
+      "published": "Sat, 28 Nov 2026 08:28:28 +0000",
+      "seen": "2026-11-28T23:42:58.387336+00:00"
+    },
+    {
+      "title": "All of the best Apple Black Friday deals still live: AirPods Pro 3 $100 off, MacBook from $599, iPad, AirTag 2, more",
+      "url": "https://9to5toys.com/2026/11/28/best-apple-black-friday-deals-airpods-pro-macbook-ipad-airtags-2/",
+      "source": "9to5Toys",
+      "category": "Elektronik",
+      "price": 100.0,
+      "published": "Sat, 28 Nov 2026 08:53:00 +0000",
+      "seen": "2026-11-28T23:42:58.387290+00:00"
+    },
+    {
+      "title": "Steals Weekly Cyber Monday Edition – Statik’s do-it-all charger, 11-in-1 multi-tool pen, Anker 65W Nano Neo, more",
+      "url": "https://9to5toys.com/2026/11/28/steals-weekly-cyber-monday-edition/",
+      "source": "9to5Toys",
+      "category": "Oyuncak",
+      "price": null,
+      "published": "Sat, 28 Nov 2026 13:00:00 +0000",
+      "seen": "2026-11-28T23:42:58.387263+00:00"
+    },
+    {
+      "title": "Fashion Weekly Cyber Monday Edition – Golf joggers $20, heated jacket under $100, quick-dry hoodie $16, more",
+      "url": "https://9to5toys.com/2026/11/28/fashion-weekly-cyber-monday-edition/",
+      "source": "9to5Toys",
+      "category": "Oyuncak",
+      "price": 20.0,
+      "published": "Sat, 28 Nov 2026 13:15:00 +0000",
+      "seen": "2026-11-28T23:42:58.387245+00:00"
+    },
+    {
+      "title": "Electrified Weekly Cyber Monday Edition: EcoFlow, Anker, Bluetti power station lows, Yozma e-dirt bikes new exclusive lows from $854, more",
+      "url": "https://9to5toys.com/2026/11/28/this-weeks-best-ev-and-e-bike-deals-12/",
+      "source": "9to5Toys",
+      "category": "Oyuncak",
+      "price": 854.0,
+      "published": "Sat, 28 Nov 2026 13:30:00 +0000",
+      "seen": "2026-11-28T23:42:58.387228+00:00"
+    },
+    {
+      "title": "Battlestation Weekly Cyber Monday Edition: Up to $1,200 gaming laptops, Copilot+ PCs, peripherals, more",
+      "url": "https://9to5toys.com/2026/11/28/9to5toys-battlestation-weekly-official-black-friday-deals/",
+      "source": "9to5Toys",
+      "category": "Oyuncak",
+      "price": 1200.0,
+      "published": "Sat, 28 Nov 2026 14:00:00 +0000",
+      "seen": "2026-11-28T23:42:58.387207+00:00"
+    },
+    {
+      "title": "STILL LIVE: Wild official AirPods Pro 3 Black Friday deal live at $100 off, 2026 AirPods Max 2 at $130 off",
+      "url": "https://9to5toys.com/2026/11/28/official-airpods-pro-3-black-friday-deal-max-2/",
+      "source": "9to5Toys",
+      "category": "Elektronik",
+      "price": 100.0,
+      "published": "Sat, 28 Nov 2026 15:04:00 +0000",
+      "seen": "2026-11-28T23:42:58.387187+00:00"
+    },
+    {
+      "title": "Best of 9to5Toys Weekly – Cyber Monday edition: Wild deals still live on Apple, Anker, Samsung, more",
+      "url": "https://9to5toys.com/2026/11/28/this-weeks-best-deals-cyber-monday-edition/",
+      "source": "9to5Toys",
+      "category": "Oyuncak",
+      "price": null,
+      "published": "Sat, 28 Nov 2026 15:12:35 +0000",
+      "seen": "2026-11-28T23:42:58.387165+00:00"
+    },
+    {
+      "title": "Hisense’s U7SG 4K TV upgrades your media experience with new-age advancements",
+      "url": "https://9to5toys.com/2026/11/28/hisenses-u7sg-4k-tv-upgrades-your-media-experience-with-new-age-advancements/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": null,
+      "published": "Sat, 28 Nov 2026 15:29:52 +0000",
+      "seen": "2026-11-28T23:42:58.387145+00:00"
+    },
+    {
+      "title": "Top 40 picks from the official adidas Black Friday sale at up to 60% off, deals from $6",
+      "url": "https://9to5toys.com/2026/11/28/adidas-black-friday-sale-2026/",
+      "source": "9to5Toys",
+      "category": "Giyim",
+      "price": 6.0,
+      "published": "Sat, 28 Nov 2026 16:59:25 +0000",
+      "seen": "2026-11-28T23:42:58.387113+00:00"
+    },
+    {
+      "title": "10 of the best Black Friday deals still live today: Apple, Pixel Watch, Switch 2 games, Anker, more",
+      "url": "https://9to5toys.com/2026/11/28/10-of-the-best-black-friday-deals-still-live-today-apple-pixel-watch-switch-2-games-anker-more/",
+      "source": "9to5Toys",
+      "category": "Saat",
+      "price": null,
+      "published": "Sat, 28 Nov 2026 19:06:45 +0000",
+      "seen": "2026-11-28T23:42:58.387086+00:00"
+    },
+    {
+      "title": "Make custom phone cases, gifts, and more: eufyMake’s E1 UV printer is over $1000 off for Black Friday",
+      "url": "https://9to5toys.com/2026/11/28/make-custom-phone-cases-gifts-and-more-eufymakes-e1-uv-printer-starts-at-1799-for-black-friday/",
+      "source": "9to5Toys",
+      "category": "Termos",
+      "price": 1000.0,
+      "published": "Sat, 28 Nov 2026 20:47:15 +0000",
+      "seen": "2026-11-28T23:42:58.387056+00:00"
+    },
+    {
+      "title": "adidas Men's Campus 00s Shoes (Semi Lucid Blue / White, Sizes 10.5, 11.5, 12.5 only) $25.50 + Free S&H",
+      "url": "https://slickdeals.net/f/20421609-ac-25-50-adidas-men-campus-00s-shoes-sizes-10-5-11-5-12-5-only?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Giyim",
+      "price": 25.5,
+      "published": "Sat, 28 Nov 2026 21:15:06 +0000",
+      "seen": "2026-11-28T23:42:58.154727+00:00"
+    },
+    {
+      "title": "10000mAh Energizer Solar Power Bank w/ 22.5W Fast Charging & 15W Wireless Charging $18 + Free S&H",
+      "url": "https://slickdeals.net/f/20428065-energizer-10k-mah-solar-power-bank-22-5w-fast-charging-15w-wireless-qi-dual-usb-c-cables-sos-emergency-flashlight-17-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 18.0,
+      "published": "Sat, 28 Nov 2026 21:22:39 +0000",
+      "seen": "2026-11-28T23:42:58.154711+00:00"
+    },
+    {
+      "title": "eufy Security SoloCam E42 4K Solar Camera: 4-Cam w/ HomeBase $430, 1-Cam $100 + Free S&H",
+      "url": "https://slickdeals.net/f/20336820-eufy-security-solocam-e42-4k-solar-camera-1-cam-100-4-cam-w-homebase-3-430-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 430.0,
+      "published": "Sat, 28 Nov 2026 21:27:56 +0000",
+      "seen": "2026-11-28T23:42:58.154691+00:00"
+    },
+    {
+      "title": "75\" Samsung U7900 Series UHD 4K Smart Tizen TV (2026) $400 + Free S&H",
+      "url": "https://slickdeals.net/f/20417691-399-99-best-buy-samsung-75-class-u7900-series-uhd-4k-smart-tizen-tv?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 400.0,
+      "published": "Sat, 28 Nov 2026 21:28:09 +0000",
+      "seen": "2026-11-28T23:42:58.154669+00:00"
+    },
+    {
+      "title": "Jackery HomePower 3600 Plus 3580Wh Power Station + 102W Fast Charger $982 + Free S&H",
+      "url": "https://slickdeals.net/f/20414139-jackery-homepower-3600-plus-3584wh-3600w-power-station-with-102w-charger-987-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 982.0,
+      "published": "Sat, 28 Nov 2026 21:31:38 +0000",
+      "seen": "2026-11-28T23:42:58.154650+00:00"
+    },
+    {
+      "title": "8Bitdo Pro 2 Bluetooth Controller w/ Hall Effect Joysticks for Switch & More $33",
+      "url": "https://slickdeals.net/f/20429223-32-99-8bitdo-pro-2-bluetooth-controller-w-hall-effect-joysticks-for-switch-more-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 33.0,
+      "published": "Sat, 28 Nov 2026 21:37:07 +0000",
+      "seen": "2026-11-28T23:42:58.154629+00:00"
+    },
+    {
+      "title": "Select Accts: 1-Yr Paramount+ Premium No-Ads Streaming Service $70",
+      "url": "https://slickdeals.net/f/20398938-select-accts-1-yr-paramount-premium-no-ads-streaming-service-70?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 70.0,
+      "published": "Sat, 28 Nov 2026 21:45:41 +0000",
+      "seen": "2026-11-28T23:42:58.154607+00:00"
+    },
+    {
+      "title": "Select Vinyls w/ AutoRip MP3 B2G1 Free + Free S&H",
+      "url": "https://slickdeals.net/f/20429286-b2g1-free-vinyl-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": null,
+      "published": "Sat, 28 Nov 2026 21:46:00 +0000",
+      "seen": "2026-11-28T23:42:58.154587+00:00"
+    },
+    {
+      "title": "Silent Hill 2 (PlayStation 5) $20",
+      "url": "https://slickdeals.net/f/20429025-19-99-silent-hill-2-ps5-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 20.0,
+      "published": "Sat, 28 Nov 2026 21:48:37 +0000",
+      "seen": "2026-11-28T23:42:58.154564+00:00"
+    },
+    {
+      "title": "Surfshark VPN Plans: 28-Months of Surfshark One VPN $44.80 & More",
+      "url": "https://slickdeals.net/f/20377614-surfshark-vpn-plans-28-months-of-surfshark-one-vpn-44-80-more?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 44.8,
+      "published": "Sat, 28 Nov 2026 21:51:45 +0000",
+      "seen": "2026-11-28T23:42:58.154542+00:00"
+    },
+    {
+      "title": "5.1-Cu Ft Midea Garage Ready Chest Freezer Convertible to Refrigerator $99 + Free Pickup",
+      "url": "https://slickdeals.net/f/20401173-midea-5-1-cu-ft-garage-ready-chest-freezer-convertible-to-refrigerator-white-99-lowes?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 99.0,
+      "published": "Sat, 28 Nov 2026 21:54:41 +0000",
+      "seen": "2026-11-28T23:42:58.154521+00:00"
+    },
+    {
+      "title": "65\" Hisense QD5 Hi-QLED Series 4K UHD Smart Roku TV (2026) $280 + Free S&H",
+      "url": "https://slickdeals.net/f/20425215-65-hisense-qd5-hi-qled-series-4k-uhd-smart-roku-tv-2026-280-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 280.0,
+      "published": "Sat, 28 Nov 2026 22:09:11 +0000",
+      "seen": "2026-11-28T23:42:58.154497+00:00"
+    },
+    {
+      "title": "140W wegear 4-Port GaN USB-C Charger w/ Foldable Plug (2 Colors) $22 + Free S&H",
+      "url": "https://slickdeals.net/f/20395206-140w-wegear-4-port-gan-usb-c-charger-w-foldable-plug-2-colors-22-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 22.0,
+      "published": "Sat, 28 Nov 2026 22:19:06 +0000",
+      "seen": "2026-11-28T23:42:58.154477+00:00"
+    },
+    {
+      "title": "Milwaukee 18V Cordless Wet/Dry Vacuum (Tool Only) $80 + Free S/H for Prime Members",
+      "url": "https://slickdeals.net/f/20429460-79-99-milwaukee-m18-2-gallon-wet-dry-vacuum-0880-20-tool-only-at-woot?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 80.0,
+      "published": "Sat, 28 Nov 2026 22:23:21 +0000",
+      "seen": "2026-11-28T23:42:58.154455+00:00"
+    },
+    {
+      "title": "Nike Men's Air Max 2017 Shoes (Cargo Khaki/Black) $85.50 + Free S&H",
+      "url": "https://slickdeals.net/f/20407512-nike-men-s-air-max-2017-shoes-cargo-khaki-black-85-48-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Giyim",
+      "price": 85.5,
+      "published": "Sat, 28 Nov 2026 22:26:39 +0000",
+      "seen": "2026-11-28T23:42:58.154434+00:00"
+    },
+    {
+      "title": "Costco Members via Uber App: 1-Yr Uber One Membership $48",
+      "url": "https://slickdeals.net/f/20428458-costco-members-1-year-uber-one-annual-membership-50-off-48-yr-then-20-off-renewals?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 48.0,
+      "published": "Sat, 28 Nov 2026 22:31:51 +0000",
+      "seen": "2026-11-28T23:42:58.154417+00:00"
+    },
+    {
+      "title": "32GB Nintendo Switch Monster Hunter Rise Del. Ed. Console w/ Monster Hunter Rise Game $300 + Free S/H",
+      "url": "https://slickdeals.net/f/20427582-32gb-nintendo-switch-monster-hunter-rise-del-ed-console-w-monster-hunter-rise-game-300-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 300.0,
+      "published": "Sat, 28 Nov 2026 22:50:10 +0000",
+      "seen": "2026-11-28T23:42:58.154395+00:00"
+    },
+    {
+      "title": "9-Pc Magic Bullet 250W Essential Personal Blender $20.15 + Free Pickup",
+      "url": "https://slickdeals.net/f/20410815-9-piece-magic-bullet-250w-personal-blender-20-15-free-pickup?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 20.15,
+      "published": "Sat, 28 Nov 2026 22:59:37 +0000",
+      "seen": "2026-11-28T23:42:58.154370+00:00"
+    },
+    {
+      "title": "It Takes Two (PCDD/Origin Digital Game Code) $8",
+      "url": "https://slickdeals.net/f/20427513-8-it-takes-two-pcdd-origin-digital-game-code-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 8.0,
+      "published": "Sat, 28 Nov 2026 23:07:28 +0000",
+      "seen": "2026-11-28T23:42:58.154341+00:00"
+    },
+    {
+      "title": "Castlevania: Belmont's Curse (Nintendo Switch) $30",
+      "url": "https://slickdeals.net/f/20428863-29-99-castlevania-belmont-s-curse-nintendo-switch-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 30.0,
+      "published": "Sat, 28 Nov 2026 23:09:38 +0000",
+      "seen": "2026-11-28T23:42:58.154313+00:00"
+    },
+    {
+      "title": "Persona 5 Royal (Nintendo Switch) $25 + Free S&H",
+      "url": "https://slickdeals.net/f/20366757-24-99-persona-5-royal-standard-edition-nintendo-switch-best-buy?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 25.0,
+      "published": "Sat, 28 Nov 2026 23:13:09 +0000",
+      "seen": "2026-11-28T23:42:58.154292+00:00"
+    },
+    {
+      "title": "1070Wh 1500W Jackery Explorer 1000 v2 LiFePO4 Power Station + 5-m Extension Cord $307 or Less + Free S&H",
+      "url": "https://slickdeals.net/f/20416020-jackery-explorer-1000-v2-1070wh-1500w-lifepo4-power-station-with-5m-ext-cord-296-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 307.0,
+      "published": "Sat, 28 Nov 2026 23:15:11 +0000",
+      "seen": "2026-11-28T23:42:58.154269+00:00"
+    },
+    {
+      "title": "128GB SanDisk Ultra Slider USB-C 3.2 Gen 1 Flash Drive + 32GB Cruzer Blade USB $24.50 + Free S&H",
+      "url": "https://slickdeals.net/f/20418357-sandisk-ultra-slider-usb-type-c-flash-drive-128gb-with-400mb-s-sequential-read-performance-24-49?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 24.5,
+      "published": "Sat, 28 Nov 2026 23:33:40 +0000",
+      "seen": "2026-11-28T23:42:58.154244+00:00"
+    },
+    {
+      "title": "Dyson Ball Animal Origin Corded Vacuum Cleaner (Blue/Iron) $190 + Free S&H",
+      "url": "https://slickdeals.net/f/20376345-dyson-ball-animal-origin-corded-vacuum-blue-iron-new-199-99-free-s-h-at-walmart?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 190.0,
+      "published": "Sat, 28 Nov 2026 23:35:18 +0000",
+      "seen": "2026-11-28T23:42:58.154216+00:00"
+    },
+    {
+      "title": "BePuzzled Level 6 Hanayama Metal Brainteaser Puzzles (3 Styles) $5.75",
+      "url": "https://slickdeals.net/f/20429703-5-74-bepuzzled-infinity-hanayama-metal-brainteaser-puzzle-level-6-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 5.75,
+      "published": "Sat, 28 Nov 2026 23:40:15 +0000",
+      "seen": "2026-11-28T23:42:58.154171+00:00"
+    },
     {
       "title": "Give your ride a whopping 175W of power with this 3-port USB-C car charger, now under $20",
       "url": "https://9to5toys.com/2026/11/27/joyroom-175w-usb-c-gan-car-charger/",
@@ -20,438 +695,6 @@
       "price": 209.0,
       "published": "Fri, 27 Nov 2026 15:56:27 +0000",
       "seen": "2026-11-28T17:36:03.920838+00:00"
-    },
-    {
-      "title": "Hands-free UWB, Apple Home Key, Matter over Thread, more headline Aqara’s $200 U400 smart lock (Reg. $270)",
-      "url": "https://9to5toys.com/2026/11/27/aqara-uwb-smart-lock-u400/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 200.0,
-      "published": "Fri, 27 Nov 2026 16:02:26 +0000",
-      "seen": "2026-11-28T17:36:03.920812+00:00"
-    },
-    {
-      "title": "Now less: Titanium Apple Watch Ultra band with tool-free resizing hits $59.50",
-      "url": "https://9to5toys.com/2026/11/27/finestone-titanium-link-apple-watch-band/",
-      "source": "9to5Toys",
-      "category": "Saat",
-      "price": 59.5,
-      "published": "Fri, 27 Nov 2026 16:10:01 +0000",
-      "seen": "2026-11-28T17:36:03.920786+00:00"
-    },
-    {
-      "title": "Titanium magnetic clasp, textured nylon, more headline Aulumu’s C03 Apple Watch band at $48 (Reg. $60)",
-      "url": "https://9to5toys.com/2026/11/27/aulumu-c03-titanium-nylon-apple-watch-band/",
-      "source": "9to5Toys",
-      "category": "Saat",
-      "price": 48.0,
-      "published": "Fri, 27 Nov 2026 16:18:54 +0000",
-      "seen": "2026-11-28T17:36:03.920776+00:00"
-    },
-    {
-      "title": "You don’t need a ton of space or cash for this $80 electric standing desk (Reg. $120)",
-      "url": "https://9to5toys.com/2026/11/27/huanuo-electric-standing-desk/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 80.0,
-      "published": "Fri, 27 Nov 2026 16:23:47 +0000",
-      "seen": "2026-11-28T17:36:03.920762+00:00"
-    },
-    {
-      "title": "Lenovo has one of the best Snapdragon X2 Plus Copilot+ PC Black Friday deals right now at a whopping $700 off",
-      "url": "https://9to5toys.com/2026/11/27/one-of-the-best-snapdragon-x2-plus-copilot-pc-black-friday-deals-at-700-off/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 700.0,
-      "published": "Fri, 27 Nov 2026 16:25:53 +0000",
-      "seen": "2026-11-28T17:36:03.920736+00:00"
-    },
-    {
-      "title": "Ditch the dongle with this Acer braided 4K60 USB-C to HDMI cable, now only $10",
-      "url": "https://9to5toys.com/2026/11/27/acer-4k-usb-c-hdmi-cable/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 10.0,
-      "published": "Fri, 27 Nov 2026 16:26:55 +0000",
-      "seen": "2026-11-28T17:36:03.920713+00:00"
-    },
-    {
-      "title": "Velotric brings back lowest prices in final Black Friday sale phase: Fold 1 Plus e-bike at $1,199, more from $1,099",
-      "url": "https://9to5toys.com/2026/11/27/velotric-black-friday-fold-1-plus-e-bike-more-from-1099/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 1199.0,
-      "published": "Fri, 27 Nov 2026 16:31:14 +0000",
-      "seen": "2026-11-28T17:36:03.920689+00:00"
-    },
-    {
-      "title": "Amazon’s Black Friday beauty deals include medicube, LANEIGE, Dyson, Shark & more from $10 (Up to 53% off)",
-      "url": "https://9to5toys.com/2026/11/27/skincare-and-hair-care-deals/",
-      "source": "9to5Toys",
-      "category": "Kozmetik",
-      "price": 10.0,
-      "published": "Fri, 27 Nov 2026 16:39:23 +0000",
-      "seen": "2026-11-28T17:36:03.920664+00:00"
-    },
-    {
-      "title": "Amazon Black Friday: ‘Today’s Big Deals’ feature Apple, Beats, OURA, Nespresso & more up to 65% off",
-      "url": "https://9to5toys.com/2026/11/27/electronic-devices-and-accessories-deals/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": null,
-      "published": "Fri, 27 Nov 2026 16:56:20 +0000",
-      "seen": "2026-11-28T17:36:03.920633+00:00"
-    },
-    {
-      "title": "New Apple TV 4K costs $300, but you can spend $280 less with Amazon’s latest Fire TV 4K Stick (67% off)",
-      "url": "https://9to5toys.com/2026/11/27/amazon-fire-tv-stick-4k-bf/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 300.0,
-      "published": "Fri, 27 Nov 2026 17:07:58 +0000",
-      "seen": "2026-11-28T17:36:03.920607+00:00"
-    },
-    {
-      "title": "Ember’s new dishwasher-safe Smart Mug 3 just hit a new Black Friday low at $95 (Save $55)",
-      "url": "https://9to5toys.com/2026/11/27/ember-dishwasher-safe-smart-mug-3-new-black-friday-low/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 95.0,
-      "published": "Fri, 27 Nov 2026 17:10:54 +0000",
-      "seen": "2026-11-28T17:36:03.920583+00:00"
-    },
-    {
-      "title": "Massive Black Friday deal knocks nearly 60% off Amazon Echo Dot Max smart speaker: $50 (Reg. $120)",
-      "url": "https://9to5toys.com/2026/11/27/amazon-echo-dot-max/",
-      "source": "9to5Toys",
-      "category": "Elektronik",
-      "price": 50.0,
-      "published": "Fri, 27 Nov 2026 17:16:55 +0000",
-      "seen": "2026-11-28T17:36:03.920558+00:00"
-    },
-    {
-      "title": "Amazon’s all-new Echo Time smart clock is a whopping $100 off for Black Friday (New low, 50% off)",
-      "url": "https://9to5toys.com/2026/11/27/amazon-echo-time-smart-clock/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 100.0,
-      "published": "Fri, 27 Nov 2026 17:25:52 +0000",
-      "seen": "2026-11-28T17:36:03.920537+00:00"
-    },
-    {
-      "title": "Official Black Friday Apple Watch deals: Series 12 $100 off, Ultra 4 $150 off, more from $179 (All-time lows)",
-      "url": "https://9to5toys.com/2026/11/27/official-black-friday-apple-watch-deals/",
-      "source": "9to5Toys",
-      "category": "Saat",
-      "price": 100.0,
-      "published": "Fri, 27 Nov 2026 17:31:46 +0000",
-      "seen": "2026-11-28T17:36:03.920513+00:00"
-    },
-    {
-      "title": "Pick up Amazon’s latest Alexa Digital Photo Frame for Black Friday at lowest prices from $115",
-      "url": "https://9to5toys.com/2026/11/27/amazon-alexa-digital-photo-frame/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 115.0,
-      "published": "Fri, 27 Nov 2026 17:31:47 +0000",
-      "seen": "2026-11-28T17:36:03.920500+00:00"
-    },
-    {
-      "title": "Yozma’s IN 10 Pro electric dirt bike bundle just got better at exclusive new $1,471 low ($977 off), more from $854",
-      "url": "https://9to5toys.com/2026/11/27/yozma-in-10-pro-electric-dirt-bike-exclusive/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 1471.0,
-      "published": "Fri, 27 Nov 2026 17:50:17 +0000",
-      "seen": "2026-11-28T17:36:03.920474+00:00"
-    },
-    {
-      "title": "Score $15 in FREE Amazon credit with Apple gift card purchases during Black Friday",
-      "url": "https://9to5toys.com/2026/11/27/free-amazon-credit-apple-gift-card-black-friday/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 15.0,
-      "published": "Fri, 27 Nov 2026 17:53:44 +0000",
-      "seen": "2026-11-28T17:36:03.920445+00:00"
-    },
-    {
-      "title": "CeraVe’s popular peptide night cream is a perfect stocking stuffer at just $11 for Black Friday",
-      "url": "https://9to5toys.com/2026/11/27/cerave-night-cream-peptides-niacinamide/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 11.0,
-      "published": "Fri, 27 Nov 2026 17:59:48 +0000",
-      "seen": "2026-11-28T17:36:03.920423+00:00"
-    },
-    {
-      "title": "Rare Black Friday SanDisk storage deals now live: SSDs, microSD cards, more from just $13 (Up to 46% off)",
-      "url": "https://9to5toys.com/2026/11/27/sandisk-memory-card-storage-deals-black-friday/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 13.0,
-      "published": "Fri, 27 Nov 2026 18:09:46 +0000",
-      "seen": "2026-11-28T17:36:03.920395+00:00"
-    },
-    {
-      "title": "Samsung’s 165Hz M9 OLED Smart Monitor hits Amazon low for Black Friday at $420 off, more from $180",
-      "url": "https://9to5toys.com/2026/11/27/samsung-165hz-m9-oled-smart-monitor-hits-amazon-low-black-friday/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 420.0,
-      "published": "Fri, 27 Nov 2026 18:49:15 +0000",
-      "seen": "2026-11-28T17:36:03.920368+00:00"
-    },
-    {
-      "title": "Gift the kids some tech: New Amazon Android tablets now at least $100 off",
-      "url": "https://9to5toys.com/2026/11/27/amazon-kids-tablet-8-inch/",
-      "source": "9to5Toys",
-      "category": "Elektronik",
-      "price": 100.0,
-      "published": "Fri, 27 Nov 2026 18:49:26 +0000",
-      "seen": "2026-11-28T17:36:03.920339+00:00"
-    },
-    {
-      "title": "Run Ethernet to your workshop with 200 feet of outdoor Cat 6 cable at $28.50 (Save 35%)",
-      "url": "https://9to5toys.com/2026/11/27/gearit-200-foot-outdoor-cat6-ethernet-cable/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 28.5,
-      "published": "Fri, 27 Nov 2026 19:02:59 +0000",
-      "seen": "2026-11-28T17:36:03.920320+00:00"
-    },
-    {
-      "title": "Add this 4K dash cam to your ride without breaking the bank, now $69.50 (Reg. $100)",
-      "url": "https://9to5toys.com/2026/11/27/rexing-v1-4k-dash-cam/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 69.5,
-      "published": "Fri, 27 Nov 2026 19:10:45 +0000",
-      "seen": "2026-11-28T17:36:03.920295+00:00"
-    },
-    {
-      "title": "Bring classic iMac G3 vibes to your Mac mini workstation for just $21 this Black Friday",
-      "url": "https://9to5toys.com/2026/11/27/spigen-mac-mini-transparent-case-black-friday/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 21.0,
-      "published": "Fri, 27 Nov 2026 19:12:01 +0000",
-      "seen": "2026-11-28T17:36:03.920271+00:00"
-    },
-    {
-      "title": "My everyday lunch just got more affordable with Huel Black Edition at $48 for 17 meals (Reg. $60)",
-      "url": "https://9to5toys.com/2026/11/27/huel-black-edition-protein-powder/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 48.0,
-      "published": "Fri, 27 Nov 2026 19:13:50 +0000",
-      "seen": "2026-11-28T17:36:03.920246+00:00"
-    },
-    {
-      "title": "Google Play Black Friday deals: Loads of Android games and apps on sale today",
-      "url": "https://9to5toys.com/2026/11/27/google-play-black-friday-deals/",
-      "source": "9to5Toys",
-      "category": "Saat",
-      "price": null,
-      "published": "Fri, 27 Nov 2026 19:16:35 +0000",
-      "seen": "2026-11-28T17:36:03.920221+00:00"
-    },
-    {
-      "title": "Casper’s breathable Element queen memory foam mattress is now 34% off at $426, more sizes from $320",
-      "url": "https://9to5toys.com/2026/11/27/casper-element-queen-memory-foam-mattress/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 426.0,
-      "published": "Fri, 27 Nov 2026 19:18:34 +0000",
-      "seen": "2026-11-28T17:36:03.920210+00:00"
-    },
-    {
-      "title": "Rare Black Friday deal hits Pokémon Pokopia on Nintendo Switch 2",
-      "url": "https://9to5toys.com/2026/11/27/pokemon-pokopia-nintendo-switch-2/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": null,
-      "published": "Fri, 27 Nov 2026 19:29:47 +0000",
-      "seen": "2026-11-28T17:36:03.920182+00:00"
-    },
-    {
-      "title": "Amazon’s Black Friday supplement deals start at just $11: Up to 33% off Thorne Research, Vital Proteins, more",
-      "url": "https://9to5toys.com/2026/11/27/dietary-supplements-and-collagen-deals/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 11.0,
-      "published": "Fri, 27 Nov 2026 20:05:14 +0000",
-      "seen": "2026-11-28T17:36:03.920155+00:00"
-    },
-    {
-      "title": "Here are the 20 most popular Black Friday Steals, cash in from $9",
-      "url": "https://9to5toys.com/2026/11/27/top-20-black-friday-steals/",
-      "source": "9to5Toys",
-      "category": "Oyuncak",
-      "price": 9.0,
-      "published": "Fri, 27 Nov 2026 20:36:18 +0000",
-      "seen": "2026-11-28T17:36:03.920128+00:00"
-    },
-    {
-      "title": "In My Cart: Here’s the gear we are scoring in the Best Buy Black Friday sale today",
-      "url": "https://9to5toys.com/2026/11/27/gear-we-buying-best-buy-black-friday-sale/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": null,
-      "published": "Fri, 27 Nov 2026 21:09:12 +0000",
-      "seen": "2026-11-28T17:36:03.920116+00:00"
-    },
-    {
-      "title": "EcoFlow’s official Black Friday Sale cuts up to 52% off power stations + bonus savings – all starting from $459",
-      "url": "https://9to5toys.com/2026/11/27/ecoflow-official-black-friday-sale-power-stations-from-459/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 459.0,
-      "published": "Fri, 27 Nov 2026 21:18:59 +0000",
-      "seen": "2026-11-28T17:36:03.920078+00:00"
-    },
-    {
-      "title": "Black Friday Green Deals hub 2026: EVs, power stations, tools, appliances, and more",
-      "url": "https://9to5toys.com/2026/11/27/thanksgiving-green-deals-hub-2026-evs-power-stations-tools-appliances-and-more/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": null,
-      "published": "Fri, 27 Nov 2026 21:19:45 +0000",
-      "seen": "2026-11-28T17:36:03.920049+00:00"
-    },
-    {
-      "title": "Here’s all the deals In My Cart for Black Friday: Yozma e-dirt bike, Anker 5kWh power station, Govee floor lamps, LEGO, more",
-      "url": "https://9to5toys.com/2026/11/27/in-my-cart-black-friday-yozma-e-dirt-bike-anker-5kwh-power-station-govee-floor-lamps-lego-more/",
-      "source": "9to5Toys",
-      "category": "Oyuncak",
-      "price": null,
-      "published": "Fri, 27 Nov 2026 21:20:09 +0000",
-      "seen": "2026-11-28T17:36:03.920025+00:00"
-    },
-    {
-      "title": "In My Cart: Here are the Amazon Black Friday deals we are buying for ourselves",
-      "url": "https://9to5toys.com/2026/11/27/we-buying-amazon-black-friday-deals/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": null,
-      "published": "Fri, 27 Nov 2026 21:47:07 +0000",
-      "seen": "2026-11-28T17:36:03.920012+00:00"
-    },
-    {
-      "title": "Last Call – Amazon’s 2026 main event Black Friday sale ends soon: Get in there before the deals are gone",
-      "url": "https://9to5toys.com/2026/11/27/amazon-2026-main-event-black-friday-sale-ends-soon/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": null,
-      "published": "Sat, 28 Nov 2026 01:00:00 +0000",
-      "seen": "2026-11-28T17:36:03.919985+00:00"
-    },
-    {
-      "title": "STILL LIVE: Anker official Black Friday deals up to 50% off: Nano chargers, Qi2.2 power banks, more from just $8",
-      "url": "https://9to5toys.com/2026/11/28/anker-official-black-friday-deals-now-live-at-up-to-50-off/",
-      "source": "9to5Toys",
-      "category": "Elektronik",
-      "price": 8.0,
-      "published": "Sat, 28 Nov 2026 08:02:00 +0000",
-      "seen": "2026-11-28T17:36:03.919948+00:00"
-    },
-    {
-      "title": "STILL LIVE: Crazy Black Friday MacBook deals on M6 MacBook Pro $250 off, M5 Air $400 off, PROLED, more",
-      "url": "https://9to5toys.com/2026/11/28/black-friday-macbook-deals-m6-pro-m5-air-proled/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 250.0,
-      "published": "Sat, 28 Nov 2026 08:05:00 +0000",
-      "seen": "2026-11-28T17:36:03.919924+00:00"
-    },
-    {
-      "title": "Amazon Cyber Monday weekend sale now live! Best Black Friday deals still live, up to 50% off ‘must-have’ gifts, more",
-      "url": "https://9to5toys.com/2026/11/28/amazon-cyber-monday-weekend-sale-now-live/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": null,
-      "published": "Sat, 28 Nov 2026 08:28:28 +0000",
-      "seen": "2026-11-28T17:36:03.919897+00:00"
-    },
-    {
-      "title": "All of the best Apple Black Friday deals still live: AirPods Pro 3 $100 off, MacBook from $599, iPad, AirTag 2, more",
-      "url": "https://9to5toys.com/2026/11/28/best-apple-black-friday-deals-airpods-pro-macbook-ipad-airtags-2/",
-      "source": "9to5Toys",
-      "category": "Elektronik",
-      "price": 100.0,
-      "published": "Sat, 28 Nov 2026 08:53:00 +0000",
-      "seen": "2026-11-28T17:36:03.919857+00:00"
-    },
-    {
-      "title": "Steals Weekly Cyber Monday Edition – Statik’s do-it-all charger, 11-in-1 multi-tool pen, Anker 65W Nano Neo, more",
-      "url": "https://9to5toys.com/2026/11/28/steals-weekly-cyber-monday-edition/",
-      "source": "9to5Toys",
-      "category": "Oyuncak",
-      "price": null,
-      "published": "Sat, 28 Nov 2026 13:00:00 +0000",
-      "seen": "2026-11-28T17:36:03.919832+00:00"
-    },
-    {
-      "title": "Fashion Weekly Cyber Monday Edition – Golf joggers $20, heated jacket under $100, quick-dry hoodie $16, more",
-      "url": "https://9to5toys.com/2026/11/28/fashion-weekly-cyber-monday-edition/",
-      "source": "9to5Toys",
-      "category": "Oyuncak",
-      "price": 20.0,
-      "published": "Sat, 28 Nov 2026 13:15:00 +0000",
-      "seen": "2026-11-28T17:36:03.919817+00:00"
-    },
-    {
-      "title": "Electrified Weekly Cyber Monday Edition: EcoFlow, Anker, Bluetti power station lows, Yozma e-dirt bikes new exclusive lows from $854, more",
-      "url": "https://9to5toys.com/2026/11/28/this-weeks-best-ev-and-e-bike-deals-12/",
-      "source": "9to5Toys",
-      "category": "Oyuncak",
-      "price": 854.0,
-      "published": "Sat, 28 Nov 2026 13:30:00 +0000",
-      "seen": "2026-11-28T17:36:03.919802+00:00"
-    },
-    {
-      "title": "Battlestation Weekly Cyber Monday Edition: Up to $1,200 gaming laptops, Copilot+ PCs, peripherals, more",
-      "url": "https://9to5toys.com/2026/11/28/9to5toys-battlestation-weekly-official-black-friday-deals/",
-      "source": "9to5Toys",
-      "category": "Oyuncak",
-      "price": 1200.0,
-      "published": "Sat, 28 Nov 2026 14:00:00 +0000",
-      "seen": "2026-11-28T17:36:03.919785+00:00"
-    },
-    {
-      "title": "STILL LIVE: Wild official AirPods Pro 3 Black Friday deal live at $100 off, 2026 AirPods Max 2 at $130 off",
-      "url": "https://9to5toys.com/2026/11/28/official-airpods-pro-3-black-friday-deal-max-2/",
-      "source": "9to5Toys",
-      "category": "Elektronik",
-      "price": 100.0,
-      "published": "Sat, 28 Nov 2026 15:04:00 +0000",
-      "seen": "2026-11-28T17:36:03.919768+00:00"
-    },
-    {
-      "title": "Best of 9to5Toys Weekly – Cyber Monday edition: Wild deals still live on Apple, Anker, Samsung, more",
-      "url": "https://9to5toys.com/2026/11/28/this-weeks-best-deals-cyber-monday-edition/",
-      "source": "9to5Toys",
-      "category": "Oyuncak",
-      "price": null,
-      "published": "Sat, 28 Nov 2026 15:12:35 +0000",
-      "seen": "2026-11-28T17:36:03.919746+00:00"
-    },
-    {
-      "title": "Hisense’s U7SG 4K TV upgrades your media experience with new-age advancements",
-      "url": "https://9to5toys.com/2026/11/28/hisenses-u7sg-4k-tv-upgrades-your-media-experience-with-new-age-advancements/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": null,
-      "published": "Sat, 28 Nov 2026 15:29:52 +0000",
-      "seen": "2026-11-28T17:36:03.919726+00:00"
-    },
-    {
-      "title": "Top 40 picks from the official adidas Black Friday sale at up to 60% off, deals from $6",
-      "url": "https://9to5toys.com/2026/11/28/adidas-black-friday-sale-2026/",
-      "source": "9to5Toys",
-      "category": "Giyim",
-      "price": 6.0,
-      "published": "Sat, 28 Nov 2026 16:59:25 +0000",
-      "seen": "2026-11-28T17:36:03.919681+00:00"
     },
     {
       "title": "14\" Rachael Ray Cook+Create Oven Safe Nonstick Aluminum Frying Pan $25",
@@ -3604,15 +3847,6 @@
       "seen": "2026-11-25T19:20:27.170738+00:00"
     },
     {
-      "title": "eufy Security SoloCam E42 4K Solar Camera: 4-Cam w/ HomeBase $430, 1-Cam $100 + Free S&H",
-      "url": "https://slickdeals.net/f/20336820-eufy-security-solocam-e42-4k-solar-camera-1-cam-100-4-cam-w-homebase-3-430-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 430.0,
-      "published": "Wed, 25 Nov 2026 17:34:17 +0000",
-      "seen": "2026-11-25T19:20:27.170728+00:00"
-    },
-    {
       "title": "26-Pc Husky Long Arm Alloy Steel Hex Key Set (SAE/Metric) $10 + Free S&H",
       "url": "https://slickdeals.net/f/20371809-9-97-fs-hd-husky-26-piece-sae-and-metric-long-arm-hex-key-set-19-97?utm_source=rss&utm_content=fp&utm_medium=RSS2",
       "source": "Slickdeals",
@@ -3737,15 +3971,6 @@
       "price": 57.0,
       "published": "Wed, 25 Nov 2026 19:00:44 +0000",
       "seen": "2026-11-25T19:20:27.170485+00:00"
-    },
-    {
-      "title": "140W wegear 4-Port GaN USB-C Charger w/ Foldable Plug (2 Colors) $22 + Free S&H",
-      "url": "https://slickdeals.net/f/20395206-140w-wegear-4-port-gan-usb-c-charger-w-foldable-plug-2-colors-22-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 22.0,
-      "published": "Wed, 25 Nov 2026 19:03:46 +0000",
-      "seen": "2026-11-25T19:20:27.170467+00:00"
     },
     {
       "title": "AMC Theatres Movie Experience For 2: 2x AMC Movie Tickets & Regular Popcorn from $22.75 & More",
@@ -5177,231 +5402,6 @@
       "price": 8.5,
       "published": "Tue, 24 Nov 2026 12:43:56 +0000",
       "seen": "2026-11-24T13:49:52.738715+00:00"
-    },
-    {
-      "title": "furReal 11\" Daisy the Yoga Goat Interactive Plush Toy $20",
-      "url": "https://slickdeals.net/f/20377053-11-inch-furreal-daisy-the-yoga-goat-interactive-toy-20-00-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Oyuncak",
-      "price": 20.0,
-      "published": "Tue, 24 Nov 2026 12:44:50 +0000",
-      "seen": "2026-11-24T13:49:52.738692+00:00"
-    },
-    {
-      "title": "94-Ct Finish Power Dishwasher Detergent Pods $10.25 w/ S&S",
-      "url": "https://slickdeals.net/f/20385501-sns-ac-10-26-or-9-24-94-ct-finish-power-dishwasher-detergent-pods-at-amazon-10-9-each?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 10.25,
-      "published": "Tue, 24 Nov 2026 12:46:30 +0000",
-      "seen": "2026-11-24T13:49:52.738681+00:00"
-    },
-    {
-      "title": "UA Tech Team Men's 1/4 Zip Pullover (Black) $12.95",
-      "url": "https://slickdeals.net/f/20383230-men-s-ua-tech-team-men-s-zip-13-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 12.95,
-      "published": "Tue, 24 Nov 2026 12:48:22 +0000",
-      "seen": "2026-11-24T13:49:52.738657+00:00"
-    },
-    {
-      "title": "2-Pk Jeenek 100W USB-C Fast Charger w/ 3', 6' & 2x 10' Cables $14.25",
-      "url": "https://slickdeals.net/f/20385228-100w-usb-c-super-fast-charger-block-65w-type-c-charging-adapter-with-3ft-6ft-10ft-10ft-cable-14-24?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 14.25,
-      "published": "Tue, 24 Nov 2026 13:06:07 +0000",
-      "seen": "2026-11-24T13:49:52.738624+00:00"
-    },
-    {
-      "title": "JBL Tune 510BT Wireless On-Ear Headphones (Black) $20",
-      "url": "https://slickdeals.net/f/20383272-jbl-tune-510bt-wireless-on-ear-headphones-black-19-94-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Elektronik",
-      "price": 20.0,
-      "published": "Tue, 24 Nov 2026 13:15:28 +0000",
-      "seen": "2026-11-24T13:49:52.738601+00:00"
-    },
-    {
-      "title": "Select Amazon Accts: 4-Pk 16.5oz. Torani Puremade Dessert Sauce (Caramel) $10.80 w/ S&S",
-      "url": "https://slickdeals.net/f/20382330-select-amazon-accts-4-pk-16-5oz-torani-puremade-dessert-sauce-caramel-10-80-w-s-s?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 10.8,
-      "published": "Tue, 24 Nov 2026 13:20:40 +0000",
-      "seen": "2026-11-24T13:49:52.738585+00:00"
-    },
-    {
-      "title": "Nike Men's Air Max Nuaxis Shoes (White/Black/White, Limited Sizes) from $44.85 + Free S&H",
-      "url": "https://slickdeals.net/f/20385201-nike-men-s-air-max-nuaxis-shoes-various-sizes-44-84-w-coupon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Giyim",
-      "price": 44.85,
-      "published": "Tue, 24 Nov 2026 13:24:50 +0000",
-      "seen": "2026-11-24T13:49:52.738555+00:00"
-    },
-    {
-      "title": "11-Piece Bosch Tap & Drill Combo Set (BDT11S) $29.60",
-      "url": "https://slickdeals.net/f/20382891-11-piece-bosch-tap-drill-combo-set-bdt11s-29-60-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 29.6,
-      "published": "Tue, 24 Nov 2026 13:30:18 +0000",
-      "seen": "2026-11-24T13:49:52.738536+00:00"
-    },
-    {
-      "title": "100' (2 x 50') Govee RGBIC Wi-Fi Smart LED Strip Lights $40 + Free S&H",
-      "url": "https://slickdeals.net/f/20384988-govee-100-rgbic-led-strip-lights-w-alexa-google-assistant-2-x-50ft-h618f-39-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 40.0,
-      "published": "Tue, 24 Nov 2026 13:40:14 +0000",
-      "seen": "2026-11-24T13:49:52.738512+00:00"
-    },
-    {
-      "title": "516-Pc LEGO Ideas Polaroid OneStep SX-70 Camera Building Set $45 + Free S&H",
-      "url": "https://slickdeals.net/f/20384769-516-piece-lego-polaroid-camera-building-set-44-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Oyuncak",
-      "price": 45.0,
-      "published": "Tue, 24 Nov 2026 13:44:47 +0000",
-      "seen": "2026-11-24T13:49:52.738466+00:00"
-    },
-    {
-      "title": "Made for Google Pixel Watch portable magnetic charging dock drops to $20 Amazon low for Black Friday",
-      "url": "https://9to5toys.com/2026/11/23/wasserstein-pixel-watch-4-5-charger/",
-      "source": "9to5Toys",
-      "category": "Saat",
-      "price": 20.0,
-      "published": "Mon, 23 Nov 2026 13:19:16 +0000",
-      "seen": "2026-11-24T02:14:56.585777+00:00"
-    },
-    {
-      "title": "Official Nintendo Switch 2 Black Friday game deals now live: Donkey Kong Bananza, Mario, Kirby, more",
-      "url": "https://9to5toys.com/2026/11/23/official-nintendo-switch-2-black-friday-game-deals/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": null,
-      "published": "Mon, 23 Nov 2026 13:53:59 +0000",
-      "seen": "2026-11-24T02:14:56.585764+00:00"
-    },
-    {
-      "title": "Samsung’s Switch 2-compatible Express microSD cards are nearly 50% off for Black Friday Week",
-      "url": "https://9to5toys.com/2026/11/23/samsung-switch-2-compatible-express-microsd-cards-are-nearly-50-off/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": null,
-      "published": "Mon, 23 Nov 2026 13:55:36 +0000",
-      "seen": "2026-11-24T02:14:56.585727+00:00"
-    },
-    {
-      "title": "Today’s iOS app deals and freebies: Backflip Madness, SOULVARS, The Last Game, more",
-      "url": "https://9to5toys.com/2026/11/23/ios-app-deals-soulvars/",
-      "source": "9to5Toys",
-      "category": "Saat",
-      "price": null,
-      "published": "Mon, 23 Nov 2026 14:21:59 +0000",
-      "seen": "2026-11-24T02:14:56.585704+00:00"
-    },
-    {
-      "title": "Save up to 40% on Razer’s latest Kishi V3/Pro USB-C mobile controllers with TMR joysticks for Black Friday Week",
-      "url": "https://9to5toys.com/2026/11/23/razer-kishi-v3-pro-usb-c-mobile-controllers-tmr-joysticks-black-friday-week/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": null,
-      "published": "Mon, 23 Nov 2026 14:32:52 +0000",
-      "seen": "2026-11-24T02:14:56.585693+00:00"
-    },
-    {
-      "title": "UGREEN’s tiny 65W charger brings dynamic fast charging to iPhone 18 Pro and Duo, now just $23 for Black Friday",
-      "url": "https://9to5toys.com/2026/11/23/ugreen-nexode-air-65w-gan-charger/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 23.0,
-      "published": "Mon, 23 Nov 2026 14:58:34 +0000",
-      "seen": "2026-11-24T02:14:56.585674+00:00"
-    },
-    {
-      "title": "Black Friday deal hub – Day 5: Apple all-time lows, Echo 60% off, Anker even lower, Nintendo, more",
-      "url": "https://9to5toys.com/2026/11/23/black-friday-deal-hub-apple-echo-anker-nintendo/",
-      "source": "9to5Toys",
-      "category": "Saat",
-      "price": null,
-      "published": "Mon, 23 Nov 2026 15:10:15 +0000",
-      "seen": "2026-11-24T02:14:56.585649+00:00"
-    },
-    {
-      "title": "EcoFlow flash sale drops TITAN Classic whole-home power station to new $2,089 low ($1,210 off), more from $854",
-      "url": "https://9to5toys.com/2026/11/23/ecoflow-flash-sale-titan-classic-whole-home-power-station/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 2089.0,
-      "published": "Mon, 23 Nov 2026 15:19:15 +0000",
-      "seen": "2026-11-24T02:14:56.585636+00:00"
-    },
-    {
-      "title": "EGO’s Z6 42-inch cordless zero-turn riding mower + 6x batteries and wall charger drops to $4,499 low ($801 off), more",
-      "url": "https://9to5toys.com/2026/11/23/ego-z6-42-inch-cordless-zero-turn-riding-mower-6x-batteries-wall-charger/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 4499.0,
-      "published": "Mon, 23 Nov 2026 15:21:42 +0000",
-      "seen": "2026-11-24T02:14:56.585612+00:00"
-    },
-    {
-      "title": "Best Buy knocks Brother all-in-one printers down to $70 for Black Friday",
-      "url": "https://9to5toys.com/2026/11/23/best-buy-brother-all-in-one-printers-black-friday/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 70.0,
-      "published": "Mon, 23 Nov 2026 15:45:00 +0000",
-      "seen": "2026-11-24T02:14:56.585588+00:00"
-    },
-    {
-      "title": "Add 70 miles to your EV for every hour charging from this 80A Autel level 2 station now at a $909 low ($390 off)",
-      "url": "https://9to5toys.com/2026/11/23/autel-maxicharger-ac-pro-80a-level-2-ev-charger-2/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 909.0,
-      "published": "Mon, 23 Nov 2026 16:00:28 +0000",
-      "seen": "2026-11-24T02:14:56.585566+00:00"
-    },
-    {
-      "title": "Sony’s INZONE H9 brings immersive 360 Spatial Sound to GTA 6, now a whopping 58% off for Black Friday (All-time low)",
-      "url": "https://9to5toys.com/2026/11/23/sony-inzone-h9-wireless-gaming-headset/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": null,
-      "published": "Mon, 23 Nov 2026 16:04:20 +0000",
-      "seen": "2026-11-24T02:14:56.585543+00:00"
-    },
-    {
-      "title": "GoTrax’s Dyno Drift electric go kart for kids just hit a new $240 low for your Christmas gifting",
-      "url": "https://9to5toys.com/2026/11/23/gotrax-dyno-drift-electric-go-kart-for-kids/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 240.0,
-      "published": "Mon, 23 Nov 2026 16:26:26 +0000",
-      "seen": "2026-11-24T02:14:56.585517+00:00"
-    },
-    {
-      "title": "Walmart has one of the best RTX 5070 gaming laptop Black Friday deals right now at a whopping $1,090 off",
-      "url": "https://9to5toys.com/2026/11/23/walmart-one-of-the-best-rtx-5070-gaming-laptop-black-friday-deals/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 1090.0,
-      "published": "Mon, 23 Nov 2026 16:40:15 +0000",
-      "seen": "2026-11-24T02:14:56.585495+00:00"
-    },
-    {
-      "title": "Land a single AirTag 2 at the lowest price ever for Black Friday: $18 Prime shipped (Nearly 40% off)",
-      "url": "https://9to5toys.com/2026/11/23/airtag-2-lowest-price-ever-black-friday/",
-      "source": "9to5Toys",
-      "category": "Elektronik",
-      "price": 18.0,
-      "published": "Mon, 23 Nov 2026 21:24:39 +0000",
-      "seen": "2026-11-24T02:14:56.584891+00:00"
     }
   ]
 }
