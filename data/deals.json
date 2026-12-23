@@ -1,8 +1,683 @@
 {
-  "updated": "2026-12-23T10:12:58.417219+00:00",
+  "updated": "2026-12-23T19:02:46.387152+00:00",
   "successful_feeds": 2,
   "feeds_total": 2,
   "deals": [
+    {
+      "title": "First look at live-action Legend of Zelda movie officially debuts today",
+      "url": "https://9to5toys.com/2026/12/22/first-look-live-action-legend-zelda-movie-today/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": null,
+      "published": "Tue, 22 Dec 2026 13:45:00 +0000",
+      "seen": "2026-12-23T19:02:46.387081+00:00"
+    },
+    {
+      "title": "Here’s over 80 gift deals from $6 still shipping in time for Christmas Day",
+      "url": "https://9to5toys.com/2026/12/22/amazon-home-and-kitchen-deals/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 6.0,
+      "published": "Tue, 22 Dec 2026 14:52:52 +0000",
+      "seen": "2026-12-23T19:02:46.387064+00:00"
+    },
+    {
+      "title": "LG’s 27-inch 155Hz UltraGear gaming monitor is nearly half off at just $89 in time for Christmas",
+      "url": "https://9to5toys.com/2026/12/22/lg-27-inch-155hz-ultragear-gaming-monitor-is-nearly-half-off-at-just-89/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 89.0,
+      "published": "Tue, 22 Dec 2026 15:01:39 +0000",
+      "seen": "2026-12-23T19:02:46.387041+00:00"
+    },
+    {
+      "title": "Best Buy offers 24-hour chance at Anker’s 3K SoloCam S340 solar security 2-cam kit + Homebase 3 at $350 (Reg. $500)",
+      "url": "https://9to5toys.com/2026/12/22/anker-3k-solocam-s340-solar-security-2-cam-kit-homebase-3/",
+      "source": "9to5Toys",
+      "category": "Elektronik",
+      "price": 350.0,
+      "published": "Tue, 22 Dec 2026 15:11:29 +0000",
+      "seen": "2026-12-23T19:02:46.387017+00:00"
+    },
+    {
+      "title": "Five-pocket golf pants falls to $20 Prime shipped (Reg. $30)",
+      "url": "https://9to5toys.com/2026/12/22/g-gradual-5-pocket-golf-pants/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 20.0,
+      "published": "Tue, 22 Dec 2026 16:13:03 +0000",
+      "seen": "2026-12-23T19:02:46.386997+00:00"
+    },
+    {
+      "title": "Bruno Marc’s lightweight winter boots feature a sherpa-covered insole at $35 (Reg. $50)",
+      "url": "https://9to5toys.com/2026/12/22/bruno-marc-mens-winter-boots/",
+      "source": "9to5Toys",
+      "category": "Ayakkabı",
+      "price": 35.0,
+      "published": "Tue, 22 Dec 2026 16:18:16 +0000",
+      "seen": "2026-12-23T19:02:46.386976+00:00"
+    },
+    {
+      "title": "Add a light jacket to your everyday rotation with this $25 G Gradual zip-up (24% off)",
+      "url": "https://9to5toys.com/2026/12/22/g-gradual-zip-up-running-jacket/",
+      "source": "9to5Toys",
+      "category": "Giyim",
+      "price": 25.0,
+      "published": "Tue, 22 Dec 2026 16:18:44 +0000",
+      "seen": "2026-12-23T19:02:46.386958+00:00"
+    },
+    {
+      "title": "Give your Apple Watch a titanium band for $59 shipped",
+      "url": "https://9to5toys.com/2026/12/22/finestone-grade-2-titanium-watch-band/",
+      "source": "9to5Toys",
+      "category": "Saat",
+      "price": 59.0,
+      "published": "Tue, 22 Dec 2026 16:24:21 +0000",
+      "seen": "2026-12-23T19:02:46.386946+00:00"
+    },
+    {
+      "title": "Give your sink a tidier look with this dish rack and drainboard, now $24 (Save 29%)",
+      "url": "https://9to5toys.com/2026/12/22/delamu-adjustable-in-sink-drying-rack/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 24.0,
+      "published": "Tue, 22 Dec 2026 16:27:29 +0000",
+      "seen": "2026-12-23T19:02:46.386936+00:00"
+    },
+    {
+      "title": "GOOLOO’s heavy-duty dual-cylinder tire inflator drops to $40 with code (50% off)",
+      "url": "https://9to5toys.com/2026/12/22/gooloo-gt160-dual-tire-inflator/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 40.0,
+      "published": "Tue, 22 Dec 2026 16:31:56 +0000",
+      "seen": "2026-12-23T19:02:46.386913+00:00"
+    },
+    {
+      "title": "Track more than weight in 2027 with this retractable smart measuring tape, now $27",
+      "url": "https://9to5toys.com/2026/12/22/renpho-smart-tape-measure-app/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 27.0,
+      "published": "Tue, 22 Dec 2026 16:35:30 +0000",
+      "seen": "2026-12-23T19:02:46.386888+00:00"
+    },
+    {
+      "title": "Linkind brings Matter to a 52-inch ceiling fan with lights, now $130 (Reg. $160)",
+      "url": "https://9to5toys.com/2026/12/22/linkind-52-inch-matter-ceiling-fan/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 130.0,
+      "published": "Tue, 22 Dec 2026 16:36:01 +0000",
+      "seen": "2026-12-23T19:02:46.386863+00:00"
+    },
+    {
+      "title": "VIOFO’s A119 V3 dash cam is a solid last-minute Xmas score down at $100",
+      "url": "https://9to5toys.com/2026/12/22/viofo-a119-v3-dash-cam/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 100.0,
+      "published": "Tue, 22 Dec 2026 16:53:42 +0000",
+      "seen": "2026-12-23T19:02:46.386839+00:00"
+    },
+    {
+      "title": "Today’s Apple TV deals up to 75% off: Tarantino flicks, Spider-Man, Mario, Indiana Jones, more",
+      "url": "https://9to5toys.com/2026/12/22/apple-tv-deals-indiana-jones-and-the-dial-of-destiny/",
+      "source": "9to5Toys",
+      "category": "Elektronik",
+      "price": null,
+      "published": "Tue, 22 Dec 2026 17:18:26 +0000",
+      "seen": "2026-12-23T19:02:46.386817+00:00"
+    },
+    {
+      "title": "JBL’s 2026 Xtreme 5 portable speaker with up to 28 hours of battery life is down at $330 ($70 off), more",
+      "url": "https://9to5toys.com/2026/12/22/jbl-2026-xtreme-5-portable-speaker/",
+      "source": "9to5Toys",
+      "category": "Elektronik",
+      "price": 330.0,
+      "published": "Tue, 22 Dec 2026 17:36:11 +0000",
+      "seen": "2026-12-23T19:02:46.386780+00:00"
+    },
+    {
+      "title": "Today’s Android app deals and freebies: Exit Interview, Lumino City, Winter Burrow, more",
+      "url": "https://9to5toys.com/2026/12/22/holiday-google-play-deals/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": null,
+      "published": "Tue, 22 Dec 2026 18:30:01 +0000",
+      "seen": "2026-12-23T19:02:46.386759+00:00"
+    },
+    {
+      "title": "Samsung’s 27-inch 5K dual-mode Odyssey G8 gaming monitor is nearly 50% off at $500 (Save $450)",
+      "url": "https://9to5toys.com/2026/12/22/samsung-27-inch-5k-dual-mode-odyssey-g8-gaming-monitor-nearly-50-off/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 500.0,
+      "published": "Tue, 22 Dec 2026 18:48:03 +0000",
+      "seen": "2026-12-23T19:02:46.386733+00:00"
+    },
+    {
+      "title": "Clear room for holiday photos with Cleaner Kit’s lifetime iPhone plan at $20 (Reg. $105)",
+      "url": "https://9to5toys.com/2026/12/22/clear-room-for-holiday-photos-with-cleaner-kits-lifetime-iphone-plan-at-20-reg-105/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 20.0,
+      "published": "Tue, 22 Dec 2026 18:59:03 +0000",
+      "seen": "2026-12-23T19:02:46.386710+00:00"
+    },
+    {
+      "title": "LEGO’s Pokémon SMART Play Jigglypuff Concert set is a great last-minute stocking stuffer at $12",
+      "url": "https://9to5toys.com/2026/12/22/lego-pokemon-jigglypuff-concert-set/",
+      "source": "9to5Toys",
+      "category": "Oyuncak",
+      "price": 12.0,
+      "published": "Tue, 22 Dec 2026 20:22:15 +0000",
+      "seen": "2026-12-23T19:02:46.386689+00:00"
+    },
+    {
+      "title": "Anker’s Matter FamiLock series of smart locks with palm vein recognition + more start from a $180 low (Up to $120 off)",
+      "url": "https://9to5toys.com/2026/12/22/anker-matter-familock-smart-locks-with-palm-vein-recognition/",
+      "source": "9to5Toys",
+      "category": "Elektronik",
+      "price": 180.0,
+      "published": "Tue, 22 Dec 2026 21:18:25 +0000",
+      "seen": "2026-12-23T19:02:46.386674+00:00"
+    },
+    {
+      "title": "EcoFlow’s latest RIVER 256Wh and 512Wh Gen4 power stations hit new lows from $218 (Up to $275 off)",
+      "url": "https://9to5toys.com/2026/12/22/ecoflow-river-256wh-and-512wh-gen4-power-stations/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 218.0,
+      "published": "Tue, 22 Dec 2026 22:10:11 +0000",
+      "seen": "2026-12-23T19:02:46.386654+00:00"
+    },
+    {
+      "title": "Best MacBook deals arriving before Christmas (Up to $500 off)",
+      "url": "https://9to5toys.com/2026/12/22/best-macbook-deals-arriving-before-christmas/",
+      "source": "9to5Toys",
+      "category": "Saat",
+      "price": 500.0,
+      "published": "Wed, 23 Dec 2026 01:20:00 +0000",
+      "seen": "2026-12-23T19:02:46.386628+00:00"
+    },
+    {
+      "title": "Giant 50% discount hits Sony’s ULT Field 1 portable speaker",
+      "url": "https://9to5toys.com/2026/12/22/giant-discount-hits-sony-bass-boosting-ult-field-1-portable-speaker/",
+      "source": "9to5Toys",
+      "category": "Elektronik",
+      "price": null,
+      "published": "Wed, 23 Dec 2026 02:33:00 +0000",
+      "seen": "2026-12-23T19:02:46.386617+00:00"
+    },
+    {
+      "title": "Best Buy launches Last-Minute flash sale: Deals ‘Ready in 1 hour’, Christmas delivery, new Doorbusters, more",
+      "url": "https://9to5toys.com/2026/12/23/best-buy-last-minute-flash-sale-deals-christmas-delivery/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": null,
+      "published": "Wed, 23 Dec 2026 10:15:36 +0000",
+      "seen": "2026-12-23T19:02:46.386598+00:00"
+    },
+    {
+      "title": "MacBook Neo up to $80 off with Christmas delivery for some Prime members",
+      "url": "https://9to5toys.com/2026/12/23/macbook-neo-christmas-delivery-deal/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 80.0,
+      "published": "Wed, 23 Dec 2026 10:53:08 +0000",
+      "seen": "2026-12-23T19:02:46.386569+00:00"
+    },
+    {
+      "title": "Most affordable M5 MacBook Air at $999 Black Friday price (All 4 colors w/ holiday delivery)",
+      "url": "https://9to5toys.com/2026/12/23/most-affordable-m5-macbook-air-deal-holiday-delivery/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 999.0,
+      "published": "Wed, 23 Dec 2026 11:14:46 +0000",
+      "seen": "2026-12-23T19:02:46.386547+00:00"
+    },
+    {
+      "title": "Best Buy 24 Days of Deals – Day 23: 55-inch QLED 4K TV at $170, RTX 5060 gaming laptop, air fryer $30, more",
+      "url": "https://9to5toys.com/2026/12/23/best-buy-day-23-deals-daily-electronics-home-deals/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 170.0,
+      "published": "Wed, 23 Dec 2026 11:42:45 +0000",
+      "seen": "2026-12-23T19:02:46.386524+00:00"
+    },
+    {
+      "title": "Score the latest Galaxy Watch 9 at up to $132 off today",
+      "url": "https://9to5toys.com/2026/12/23/score-latest-galaxy-watch-9-deal/",
+      "source": "9to5Toys",
+      "category": "Saat",
+      "price": 132.0,
+      "published": "Wed, 23 Dec 2026 11:53:45 +0000",
+      "seen": "2026-12-23T19:02:46.386498+00:00"
+    },
+    {
+      "title": "Score AirPods Max 2 at all-time low pricing as soon as today ($150 off)",
+      "url": "https://9to5toys.com/2026/12/23/score-airpods-max-2-best-price-ever/",
+      "source": "9to5Toys",
+      "category": "Elektronik",
+      "price": 150.0,
+      "published": "Wed, 23 Dec 2026 12:21:24 +0000",
+      "seen": "2026-12-23T19:02:46.386487+00:00"
+    },
+    {
+      "title": "Amazon launches giant Winter Sale: Last-minute holiday offers, 2027 Must-Haves, Apple, more",
+      "url": "https://9to5toys.com/2026/12/23/amazon-launches-giant-winter-sale/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": null,
+      "published": "Wed, 23 Dec 2026 13:04:40 +0000",
+      "seen": "2026-12-23T19:02:46.386464+00:00"
+    },
+    {
+      "title": "Baseus’ all-in-one 45W power bank charges your iPhone, Apple Watch, and more for just $26 (All-time low)",
+      "url": "https://9to5toys.com/2026/12/23/baseus-10k-power-bank-apple-watch-charger/",
+      "source": "9to5Toys",
+      "category": "Saat",
+      "price": 26.0,
+      "published": "Wed, 23 Dec 2026 13:06:59 +0000",
+      "seen": "2026-12-23T19:02:46.386439+00:00"
+    },
+    {
+      "title": "Join Timmy and Tommy fishing with this 513-piece LEGO Animal Crossing set at its new $42 low",
+      "url": "https://9to5toys.com/2026/12/23/lego-animal-crossing-timmy-tommy-set/",
+      "source": "9to5Toys",
+      "category": "Oyuncak",
+      "price": 42.0,
+      "published": "Wed, 23 Dec 2026 13:44:48 +0000",
+      "seen": "2026-12-23T19:02:46.386424+00:00"
+    },
+    {
+      "title": "Segway’s 2026 MUXI and MUXI Pro smart cargo e-bikes are at their best prices for Xmas starting from $1,500",
+      "url": "https://9to5toys.com/2026/12/23/segways-muxi-and-muxi-pro-smart-cargo-e-bikes/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 1500.0,
+      "published": "Wed, 23 Dec 2026 13:52:00 +0000",
+      "seen": "2026-12-23T19:02:46.386404+00:00"
+    },
+    {
+      "title": "Thousands of PS5 and Switch 2 games on sale for the holidays",
+      "url": "https://9to5toys.com/2026/12/23/thousands-ps5-switch-2-game-deals/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": null,
+      "published": "Wed, 23 Dec 2026 13:52:47 +0000",
+      "seen": "2026-12-23T19:02:46.386377+00:00"
+    },
+    {
+      "title": "Bose headphones and sport buds for your new year fitness kit up to 35% off (Amazon lows)",
+      "url": "https://9to5toys.com/2026/12/23/bose-quietcomfort-and-ultra-earbuds-deals/",
+      "source": "9to5Toys",
+      "category": "Elektronik",
+      "price": null,
+      "published": "Wed, 23 Dec 2026 13:59:23 +0000",
+      "seen": "2026-12-23T19:02:46.386342+00:00"
+    },
+    {
+      "title": "Grab Worx’s 2-in-1 20V 10-inch cordless chainsaw + pole saw kit at a $123 2026 low ($47 off), more from $84",
+      "url": "https://9to5toys.com/2026/12/23/worx-2-in-1-20v-10-inch-cordless-chainsaw-pole-saw-kit/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 123.0,
+      "published": "Wed, 23 Dec 2026 14:25:32 +0000",
+      "seen": "2026-12-23T19:02:46.386324+00:00"
+    },
+    {
+      "title": "Mid-week iOS app deals and freebies: Disco Elysium, Trials of Mana, more",
+      "url": "https://9to5toys.com/2026/12/23/ios-app-deals-servant-of-the-lake/",
+      "source": "9to5Toys",
+      "category": "Saat",
+      "price": null,
+      "published": "Wed, 23 Dec 2026 14:25:55 +0000",
+      "seen": "2026-12-23T19:02:46.386300+00:00"
+    },
+    {
+      "title": "Aqara’s W200 Smart Thermostat with Apple Adaptive Temperature tech back to all-time low (25% off)",
+      "url": "https://9to5toys.com/2026/12/23/aqaras-w200-smart-thermostat-apple-adaptive-temperature-deal/",
+      "source": "9to5Toys",
+      "category": "Termos",
+      "price": null,
+      "published": "Wed, 23 Dec 2026 14:57:00 +0000",
+      "seen": "2026-12-23T19:02:46.386288+00:00"
+    },
+    {
+      "title": "Grab Segway’s Find My-equipped Max G2 e-scooter down at $630 for 2027 commute needs ($370 off), more",
+      "url": "https://9to5toys.com/2026/12/23/segway-max-g2-electric-scooter/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 630.0,
+      "published": "Wed, 23 Dec 2026 16:23:37 +0000",
+      "seen": "2026-12-23T19:02:46.386263+00:00"
+    },
+    {
+      "title": "UGREEN’s glacier blue 2-in-1 25W charger is down to $24 (Reg. $60)",
+      "url": "https://9to5toys.com/2026/12/23/ugreen-magflow-qi2-25w-charging-station/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 24.0,
+      "published": "Wed, 23 Dec 2026 16:52:46 +0000",
+      "seen": "2026-12-23T19:02:46.386239+00:00"
+    },
+    {
+      "title": "Get two Apple Home-compatible Matter light switches for $21.50",
+      "url": "https://9to5toys.com/2026/12/23/tp-link-tapo-matter-smart-switch-2pack/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 21.5,
+      "published": "Wed, 23 Dec 2026 16:53:47 +0000",
+      "seen": "2026-12-23T19:02:46.386216+00:00"
+    },
+    {
+      "title": "EcoFlow Xmas Holiday Sale drops TITAN Classic 500W solar bundle + FREE Power Hat to $2,849 low ($1,378 off), more from $229",
+      "url": "https://9to5toys.com/2026/12/23/ecoflow-christmas-holiday-sale-titan-classic-power-station/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 2849.0,
+      "published": "Wed, 23 Dec 2026 16:57:00 +0000",
+      "seen": "2026-12-23T19:02:46.386193+00:00"
+    },
+    {
+      "title": "Worx’s Nitro 40V 15-inch attachment-capable string trimmer + 2x batteries hits $220 2026 low, more from $170",
+      "url": "https://9to5toys.com/2026/12/23/worx-nitro-40v-15-inch-attachment-capable-string-trimmer-2x-batteries/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 220.0,
+      "published": "Wed, 23 Dec 2026 16:58:56 +0000",
+      "seen": "2026-12-23T19:02:46.386166+00:00"
+    },
+    {
+      "title": "Make mismatched cords look uniform with this $6.50 braided sleeve (21% off)",
+      "url": "https://9to5toys.com/2026/12/23/delamu-10ft-braided-cable-sleeve/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 6.5,
+      "published": "Wed, 23 Dec 2026 17:00:28 +0000",
+      "seen": "2026-12-23T19:02:46.386141+00:00"
+    },
+    {
+      "title": "LISEN’s dual-retractable USB-C car charger reaches 138W total at $17 with code (43% off)",
+      "url": "https://9to5toys.com/2026/12/23/lisen-138w-dual-retractable-car-charger/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 17.0,
+      "published": "Wed, 23 Dec 2026 17:02:54 +0000",
+      "seen": "2026-12-23T19:02:46.386116+00:00"
+    },
+    {
+      "title": "Textured black magnetic Apple Watch band hits $14.50 (Save 37%)",
+      "url": "https://9to5toys.com/2026/12/23/astorgos-magnetic-silicone-apple-watch-band/",
+      "source": "9to5Toys",
+      "category": "Saat",
+      "price": 14.5,
+      "published": "Wed, 23 Dec 2026 17:03:47 +0000",
+      "seen": "2026-12-23T19:02:46.386089+00:00"
+    },
+    {
+      "title": "UGREEN’s compact 45W 6-in-1 travel adapter returns to $28 (Reg. $40)",
+      "url": "https://9to5toys.com/2026/12/23/ugreen-45w-gan-travel-adapter/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 28.0,
+      "published": "Wed, 23 Dec 2026 17:07:57 +0000",
+      "seen": "2026-12-23T19:02:46.386076+00:00"
+    },
+    {
+      "title": "Gear up for 2027 with REDTIGER multi-channel dash cams from $150 (Up to 33% off)",
+      "url": "https://9to5toys.com/2026/12/23/redtiger-multi-channel-dash-cams-starting-from-150/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 150.0,
+      "published": "Wed, 23 Dec 2026 17:40:04 +0000",
+      "seen": "2026-12-23T19:02:46.386047+00:00"
+    },
+    {
+      "title": "Anker SOLIX Christmas Sale drops new 5kWh S5000 power station to exclusive $2,660 ($940 off), more from $530",
+      "url": "https://9to5toys.com/2026/12/23/anker-solix-christmas-sale-5kwh-s5000-power-station/",
+      "source": "9to5Toys",
+      "category": "Elektronik",
+      "price": 2660.0,
+      "published": "Wed, 23 Dec 2026 18:42:10 +0000",
+      "seen": "2026-12-23T19:02:46.386022+00:00"
+    },
+    {
+      "title": "Yozma launches upgraded IN 11 Pro stunt-ready electric dirt bike for taller riders with exclusive $395 savings at $1,804",
+      "url": "https://9to5toys.com/2026/12/23/yozma-launches-in-11-pro-stunt-ready-electric-dirt-bike/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": 395.0,
+      "published": "Wed, 23 Dec 2026 18:43:49 +0000",
+      "seen": "2026-12-23T19:02:46.385984+00:00"
+    },
+    {
+      "title": "40mm Citizen Men's Super Titanium Zenshin Watch (Orange Dial) $269 + Free S&H",
+      "url": "https://slickdeals.net/f/20564661-citizen-zenshin-super-titanium-eco-drive-sapphire-crystal-item-no-aw0130-85z-269?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Saat",
+      "price": 269.0,
+      "published": "Wed, 23 Dec 2026 16:00:27 +0000",
+      "seen": "2026-12-23T19:02:46.224401+00:00"
+    },
+    {
+      "title": "LEXIVON 2-IN-1 Laser & Tape Measure (Tape 16', Laser 130') $29.90 + Free S&H",
+      "url": "https://slickdeals.net/f/20544612-lexivon-2-in-1-digital-laser-tape-measure-w-130ft-laser-distance-meter-16ft-autolock-tape-lx-201-29-89-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 29.9,
+      "published": "Wed, 23 Dec 2026 16:14:20 +0000",
+      "seen": "2026-12-23T19:02:46.224394+00:00"
+    },
+    {
+      "title": "15-Oz Summer's Eve Daily Refreshing All Over Feminine Body Wash $1.75 w/ S&S",
+      "url": "https://slickdeals.net/f/20572791-sns-ac-1-74-or-1-24-15-oz-summer-s-eve-daily-refreshing-all-over-feminine-body-wash-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 1.75,
+      "published": "Wed, 23 Dec 2026 16:27:46 +0000",
+      "seen": "2026-12-23T19:02:46.224376+00:00"
+    },
+    {
+      "title": "Anker 100W 3-Port GaN USB-C Charger w/ Smart Display (2 Colors) $46 + Free S&H",
+      "url": "https://slickdeals.net/f/20566488-anker-100w-3-port-gan-usb-c-charger-various-colors-45-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Elektronik",
+      "price": 46.0,
+      "published": "Wed, 23 Dec 2026 16:31:12 +0000",
+      "seen": "2026-12-23T19:02:46.224359+00:00"
+    },
+    {
+      "title": "Walgreens: 36.7-oz Gain Rinse Laundry Odor Remover (Original Scent) $4 + Free Pickup on $10+",
+      "url": "https://slickdeals.net/f/20565189-gain-rinse-laundry-odor-remover-original-36-7-fl-oz-3-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 4.0,
+      "published": "Wed, 23 Dec 2026 16:33:37 +0000",
+      "seen": "2026-12-23T19:02:46.224345+00:00"
+    },
+    {
+      "title": "41mm Bulova Marine Star Automatic Blue Dial Men's Watch $305 + Free S&H",
+      "url": "https://slickdeals.net/f/20564703-bulova-marine-star-automatic-sapphire-crystal-blue-dial-men-s-watch-item-no-98b466-305?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Saat",
+      "price": 305.0,
+      "published": "Wed, 23 Dec 2026 16:51:01 +0000",
+      "seen": "2026-12-23T19:02:46.224328+00:00"
+    },
+    {
+      "title": "BJ Members: CyberPowerPC Desktop: Ryzen 7 8700F, Radeon RX 9070, 32GB DDR5 $1750 + Free S&H",
+      "url": "https://slickdeals.net/f/20572848-1749-99-cyberpowerpc-gamer-supreme-gaming-desktop-pc-amd-ryzen-7-32gb-ram-2tb-ssd-amd-radeon-rx-9070-gre-12gb-at-bjs-wholesale-club?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 1750.0,
+      "published": "Wed, 23 Dec 2026 17:11:01 +0000",
+      "seen": "2026-12-23T19:02:46.224321+00:00"
+    },
+    {
+      "title": "Who Framed Roger Rabbit (4K Ultra HD + Blu-Ray + Digital) $19.20",
+      "url": "https://slickdeals.net/f/20573061-who-framed-roger-rabbit-4k-uhd-blu-ray-digital-19-19-amazon-com?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 19.2,
+      "published": "Wed, 23 Dec 2026 17:14:32 +0000",
+      "seen": "2026-12-23T19:02:46.224307+00:00"
+    },
+    {
+      "title": "Select Accts: Microsoft Xbox Wireless Controller (Black or Robot White) + Filler Item $32 + Free Pickup",
+      "url": "https://slickdeals.net/f/20574729-select-accounts-xbox-wireless-controller-carbon-black-robot-white-32-walmart?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 32.0,
+      "published": "Wed, 23 Dec 2026 17:16:41 +0000",
+      "seen": "2026-12-23T19:02:46.224292+00:00"
+    },
+    {
+      "title": "Levi's Winter Sale: Select Styles Up to 50% Off + Free S&H on $75+",
+      "url": "https://slickdeals.net/f/20572161-up-to-50-off-levi-s-winter-sale?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 75.0,
+      "published": "Wed, 23 Dec 2026 17:24:10 +0000",
+      "seen": "2026-12-23T19:02:46.224272+00:00"
+    },
+    {
+      "title": "Walmart Stores: AT&T Prepaid 128GB Apple iPhone 16e (Locked) w/ 1-Month of Service $244 (New Lines Only)",
+      "url": "https://slickdeals.net/f/20575437-walmart-stores-at-t-prepaid-128gb-apple-iphone-16e-locked-w-1-month-of-service-244-new-lines-only?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 244.0,
+      "published": "Wed, 23 Dec 2026 17:25:19 +0000",
+      "seen": "2026-12-23T19:02:46.224254+00:00"
+    },
+    {
+      "title": "Goodyear Assurance Finesse All Season 215/55R17 94H Passenger Tire $95 + Free S&H",
+      "url": "https://slickdeals.net/f/20565825-95-walmart-goodyear-assurance-finesse-all-season-215-55r17-94h-passenger-tire?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 95.0,
+      "published": "Wed, 23 Dec 2026 17:27:01 +0000",
+      "seen": "2026-12-23T19:02:46.224234+00:00"
+    },
+    {
+      "title": "Men's Heavyweight Sherpa Lined Full Zip-Up Hoodie 2-Pk $38, 1-Pk $25 + Free S&H w/ Prime",
+      "url": "https://slickdeals.net/f/20565645-men-s-heavyweight-sherpa-lined-full-zip-up-hoodie-with-ribber-cuffs-s-2xl-24-99-woot?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Giyim",
+      "price": 38.0,
+      "published": "Wed, 23 Dec 2026 17:28:45 +0000",
+      "seen": "2026-12-23T19:02:46.224219+00:00"
+    },
+    {
+      "title": "TNELTUEB 3-in-1 Cordless Lumbar Support Massage Pillow $24 + Free S&H",
+      "url": "https://slickdeals.net/f/20573955-3-in-1-tneltueb-cordless-lumbar-support-massage-pillow-23-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Oyuncak",
+      "price": 24.0,
+      "published": "Wed, 23 Dec 2026 17:28:48 +0000",
+      "seen": "2026-12-23T19:02:46.224207+00:00"
+    },
+    {
+      "title": "RYOBI ONE+ Cordless Inflator/Deflator w/ 4Ah & 2Ah Batteries & Charger $89 + Free S&H",
+      "url": "https://slickdeals.net/f/20570889-ryobi-one-cordless-inflator-deflator-w-4ah-2ah-batteries-charger-89-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 89.0,
+      "published": "Wed, 23 Dec 2026 17:34:00 +0000",
+      "seen": "2026-12-23T19:02:46.224194+00:00"
+    },
+    {
+      "title": "Botslab G300H Plus 4K/1080P Dual Dash Cam w/ STARVIS 2 $85.50 + Free S&H",
+      "url": "https://slickdeals.net/f/20517855-botslab-g300h-plus-4k-1080p-dual-dash-cam-w-64gb-microsd-starvis-2-5-8ghz-wifi-gps-85-49-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 85.5,
+      "published": "Wed, 23 Dec 2026 17:40:54 +0000",
+      "seen": "2026-12-23T19:02:46.224177+00:00"
+    },
+    {
+      "title": "FLASHFORGE Creator 5 4-Toolhead Multi-Color 3D Printer $449.10 + Free S&H",
+      "url": "https://slickdeals.net/f/20573436-flashforge-creator-5-4-toolhead-changer-3d-printer-multi-color-printing-near-zero-waste-system-corexy-600mm-s-fdm-3d-printer-gray-499?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 449.1,
+      "published": "Wed, 23 Dec 2026 17:54:48 +0000",
+      "seen": "2026-12-23T19:02:46.224158+00:00"
+    },
+    {
+      "title": "FrutPunch Inflatable Camping Sleeping Pad w/ Built-In Pillow & Foot Pump $11.50",
+      "url": "https://slickdeals.net/f/20577789-frutpunch-inflatable-camping-sleeping-pad-w-built-in-pillow-foot-pump-green-11-49-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 11.5,
+      "published": "Wed, 23 Dec 2026 18:02:05 +0000",
+      "seen": "2026-12-23T19:02:46.224137+00:00"
+    },
+    {
+      "title": "12-Pk 14-Oz ARM & HAMMER Baking Soda Fridge-n-Freezer Odor Absorber $9.75 w/ S&S",
+      "url": "https://slickdeals.net/f/20573109-12-pack-14-oz-arm-and-hammer-baking-soda-fridge-n-freezer-odor-absorber-9-75-w-s-s-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 9.75,
+      "published": "Wed, 23 Dec 2026 18:11:05 +0000",
+      "seen": "2026-12-23T19:02:46.224114+00:00"
+    },
+    {
+      "title": "AMD Ryzen 7 9800X3D + 32GB Corsair DDR5 6000MHz RAM + MSI B850 Tomahawk Max ATX Mobo $850 + Free S&H",
+      "url": "https://slickdeals.net/f/20577273-amd-ryzen-7-9800x3d-32gb-corsair-ddr5-6000mhz-ram-msi-b850-tomahawk-max-atx-mobo-850-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 850.0,
+      "published": "Wed, 23 Dec 2026 18:12:00 +0000",
+      "seen": "2026-12-23T19:02:46.224091+00:00"
+    },
+    {
+      "title": "Open Box: DJI Osmo Mobile 8 Smartphone Gimbal w/ AI Tracking & 360° Pan $53.60 + Free S&H",
+      "url": "https://slickdeals.net/f/20573508-open-box-dji-osmo-mobile-8-smartphone-gimbal-w-ai-tracking-360-pan-open-box-53-60-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 53.6,
+      "published": "Wed, 23 Dec 2026 18:37:35 +0000",
+      "seen": "2026-12-23T19:02:46.224071+00:00"
+    },
+    {
+      "title": "58-Pc Steelite Electric Precision Screwdriver Kit w/ Magnetic Workpad $19",
+      "url": "https://slickdeals.net/f/20577150-58-piece-steelite-electric-precision-screwdriver-kit-w-magnetic-workpad-az6070-18-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 19.0,
+      "published": "Wed, 23 Dec 2026 18:40:53 +0000",
+      "seen": "2026-12-23T19:02:46.224047+00:00"
+    },
+    {
+      "title": "National Tree Company 6.5' Unlit Dunhill Fir Artificial Christmas Tree $62.65 + Free S/H",
+      "url": "https://slickdeals.net/f/20564361-national-tree-company-6-5-unlit-dunhill-fir-artificial-christmas-tree-w-stand-62-66-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 62.65,
+      "published": "Wed, 23 Dec 2026 18:52:24 +0000",
+      "seen": "2026-12-23T19:02:46.224027+00:00"
+    },
+    {
+      "title": "Milwaukee M18 FUEL 18V Brushless Oscillating Multi-Tool w/ 5.0 Ah Battery & Charger $199 + Free S&H",
+      "url": "https://slickdeals.net/f/20571054-milwaukee-m18-fuel-18v-lithium-ion-cordless-brushless-oscillating-multi-tool-with-5-0-ah-battery-and-charger-starter-kit-199-homedepot?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 199.0,
+      "published": "Wed, 23 Dec 2026 18:57:30 +0000",
+      "seen": "2026-12-23T19:02:46.224007+00:00"
+    },
+    {
+      "title": "Ekouaer Women's Short Sleeve Tunic (Various) $7",
+      "url": "https://slickdeals.net/f/20573184-ekouaer-short-sleeve-0-neck-tunic-cute-work-shirts-6-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 7.0,
+      "published": "Wed, 23 Dec 2026 19:00:08 +0000",
+      "seen": "2026-12-23T19:02:46.223967+00:00"
+    },
     {
       "title": "AirPods 5 with ANC back at $89 all-time low with holiday delivery (if you’re quick)",
       "url": "https://9to5toys.com/2026/12/21/new-airpods-5-anc-best-price-holiday-delivery/",
@@ -245,213 +920,6 @@
       "price": null,
       "published": "Tue, 22 Dec 2026 13:44:14 +0000",
       "seen": "2026-12-23T10:12:58.416460+00:00"
-    },
-    {
-      "title": "First look at live-action Legend of Zelda movie officially debuts today",
-      "url": "https://9to5toys.com/2026/12/22/first-look-live-action-legend-zelda-movie-today/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": null,
-      "published": "Tue, 22 Dec 2026 13:45:00 +0000",
-      "seen": "2026-12-23T10:12:58.416436+00:00"
-    },
-    {
-      "title": "Here’s over 80 gift deals from $6 still shipping in time for Christmas Day",
-      "url": "https://9to5toys.com/2026/12/22/amazon-home-and-kitchen-deals/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 6.0,
-      "published": "Tue, 22 Dec 2026 14:52:52 +0000",
-      "seen": "2026-12-23T10:12:58.416414+00:00"
-    },
-    {
-      "title": "LG’s 27-inch 155Hz UltraGear gaming monitor is nearly half off at just $89 in time for Christmas",
-      "url": "https://9to5toys.com/2026/12/22/lg-27-inch-155hz-ultragear-gaming-monitor-is-nearly-half-off-at-just-89/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 89.0,
-      "published": "Tue, 22 Dec 2026 15:01:39 +0000",
-      "seen": "2026-12-23T10:12:58.416386+00:00"
-    },
-    {
-      "title": "Best Buy offers 24-hour chance at Anker’s 3K SoloCam S340 solar security 2-cam kit + Homebase 3 at $350 (Reg. $500)",
-      "url": "https://9to5toys.com/2026/12/22/anker-3k-solocam-s340-solar-security-2-cam-kit-homebase-3/",
-      "source": "9to5Toys",
-      "category": "Elektronik",
-      "price": 350.0,
-      "published": "Tue, 22 Dec 2026 15:11:29 +0000",
-      "seen": "2026-12-23T10:12:58.416356+00:00"
-    },
-    {
-      "title": "Five-pocket golf pants falls to $20 Prime shipped (Reg. $30)",
-      "url": "https://9to5toys.com/2026/12/22/g-gradual-5-pocket-golf-pants/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 20.0,
-      "published": "Tue, 22 Dec 2026 16:13:03 +0000",
-      "seen": "2026-12-23T10:12:58.416331+00:00"
-    },
-    {
-      "title": "Bruno Marc’s lightweight winter boots feature a sherpa-covered insole at $35 (Reg. $50)",
-      "url": "https://9to5toys.com/2026/12/22/bruno-marc-mens-winter-boots/",
-      "source": "9to5Toys",
-      "category": "Ayakkabı",
-      "price": 35.0,
-      "published": "Tue, 22 Dec 2026 16:18:16 +0000",
-      "seen": "2026-12-23T10:12:58.416305+00:00"
-    },
-    {
-      "title": "Add a light jacket to your everyday rotation with this $25 G Gradual zip-up (24% off)",
-      "url": "https://9to5toys.com/2026/12/22/g-gradual-zip-up-running-jacket/",
-      "source": "9to5Toys",
-      "category": "Giyim",
-      "price": 25.0,
-      "published": "Tue, 22 Dec 2026 16:18:44 +0000",
-      "seen": "2026-12-23T10:12:58.416282+00:00"
-    },
-    {
-      "title": "Give your Apple Watch a titanium band for $59 shipped",
-      "url": "https://9to5toys.com/2026/12/22/finestone-grade-2-titanium-watch-band/",
-      "source": "9to5Toys",
-      "category": "Saat",
-      "price": 59.0,
-      "published": "Tue, 22 Dec 2026 16:24:21 +0000",
-      "seen": "2026-12-23T10:12:58.416265+00:00"
-    },
-    {
-      "title": "Give your sink a tidier look with this dish rack and drainboard, now $24 (Save 29%)",
-      "url": "https://9to5toys.com/2026/12/22/delamu-adjustable-in-sink-drying-rack/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 24.0,
-      "published": "Tue, 22 Dec 2026 16:27:29 +0000",
-      "seen": "2026-12-23T10:12:58.416252+00:00"
-    },
-    {
-      "title": "GOOLOO’s heavy-duty dual-cylinder tire inflator drops to $40 with code (50% off)",
-      "url": "https://9to5toys.com/2026/12/22/gooloo-gt160-dual-tire-inflator/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 40.0,
-      "published": "Tue, 22 Dec 2026 16:31:56 +0000",
-      "seen": "2026-12-23T10:12:58.416223+00:00"
-    },
-    {
-      "title": "Track more than weight in 2027 with this retractable smart measuring tape, now $27",
-      "url": "https://9to5toys.com/2026/12/22/renpho-smart-tape-measure-app/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 27.0,
-      "published": "Tue, 22 Dec 2026 16:35:30 +0000",
-      "seen": "2026-12-23T10:12:58.416192+00:00"
-    },
-    {
-      "title": "Linkind brings Matter to a 52-inch ceiling fan with lights, now $130 (Reg. $160)",
-      "url": "https://9to5toys.com/2026/12/22/linkind-52-inch-matter-ceiling-fan/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 130.0,
-      "published": "Tue, 22 Dec 2026 16:36:01 +0000",
-      "seen": "2026-12-23T10:12:58.416160+00:00"
-    },
-    {
-      "title": "VIOFO’s A119 V3 dash cam is a solid last-minute Xmas score down at $100",
-      "url": "https://9to5toys.com/2026/12/22/viofo-a119-v3-dash-cam/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 100.0,
-      "published": "Tue, 22 Dec 2026 16:53:42 +0000",
-      "seen": "2026-12-23T10:12:58.416123+00:00"
-    },
-    {
-      "title": "Today’s Apple TV deals up to 75% off: Tarantino flicks, Spider-Man, Mario, Indiana Jones, more",
-      "url": "https://9to5toys.com/2026/12/22/apple-tv-deals-indiana-jones-and-the-dial-of-destiny/",
-      "source": "9to5Toys",
-      "category": "Elektronik",
-      "price": null,
-      "published": "Tue, 22 Dec 2026 17:18:26 +0000",
-      "seen": "2026-12-23T10:12:58.416091+00:00"
-    },
-    {
-      "title": "JBL’s 2026 Xtreme 5 portable speaker with up to 28 hours of battery life is down at $330 ($70 off), more",
-      "url": "https://9to5toys.com/2026/12/22/jbl-2026-xtreme-5-portable-speaker/",
-      "source": "9to5Toys",
-      "category": "Elektronik",
-      "price": 330.0,
-      "published": "Tue, 22 Dec 2026 17:36:11 +0000",
-      "seen": "2026-12-23T10:12:58.416062+00:00"
-    },
-    {
-      "title": "Today’s Android app deals and freebies: Exit Interview, Lumino City, Winter Burrow, more",
-      "url": "https://9to5toys.com/2026/12/22/holiday-google-play-deals/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": null,
-      "published": "Tue, 22 Dec 2026 18:30:01 +0000",
-      "seen": "2026-12-23T10:12:58.416036+00:00"
-    },
-    {
-      "title": "Samsung’s 27-inch 5K dual-mode Odyssey G8 gaming monitor is nearly 50% off at $500 (Save $450)",
-      "url": "https://9to5toys.com/2026/12/22/samsung-27-inch-5k-dual-mode-odyssey-g8-gaming-monitor-nearly-50-off/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 500.0,
-      "published": "Tue, 22 Dec 2026 18:48:03 +0000",
-      "seen": "2026-12-23T10:12:58.416003+00:00"
-    },
-    {
-      "title": "Clear room for holiday photos with Cleaner Kit’s lifetime iPhone plan at $20 (Reg. $105)",
-      "url": "https://9to5toys.com/2026/12/22/clear-room-for-holiday-photos-with-cleaner-kits-lifetime-iphone-plan-at-20-reg-105/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 20.0,
-      "published": "Tue, 22 Dec 2026 18:59:03 +0000",
-      "seen": "2026-12-23T10:12:58.415973+00:00"
-    },
-    {
-      "title": "LEGO’s Pokémon SMART Play Jigglypuff Concert set is a great last-minute stocking stuffer at $12",
-      "url": "https://9to5toys.com/2026/12/22/lego-pokemon-jigglypuff-concert-set/",
-      "source": "9to5Toys",
-      "category": "Oyuncak",
-      "price": 12.0,
-      "published": "Tue, 22 Dec 2026 20:22:15 +0000",
-      "seen": "2026-12-23T10:12:58.415947+00:00"
-    },
-    {
-      "title": "Anker’s Matter FamiLock series of smart locks with palm vein recognition + more start from a $180 low (Up to $120 off)",
-      "url": "https://9to5toys.com/2026/12/22/anker-matter-familock-smart-locks-with-palm-vein-recognition/",
-      "source": "9to5Toys",
-      "category": "Elektronik",
-      "price": 180.0,
-      "published": "Tue, 22 Dec 2026 21:18:25 +0000",
-      "seen": "2026-12-23T10:12:58.415926+00:00"
-    },
-    {
-      "title": "EcoFlow’s latest RIVER 256Wh and 512Wh Gen4 power stations hit new lows from $218 (Up to $275 off)",
-      "url": "https://9to5toys.com/2026/12/22/ecoflow-river-256wh-and-512wh-gen4-power-stations/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 218.0,
-      "published": "Tue, 22 Dec 2026 22:10:11 +0000",
-      "seen": "2026-12-23T10:12:58.415899+00:00"
-    },
-    {
-      "title": "Best MacBook deals arriving before Christmas (Up to $500 off)",
-      "url": "https://9to5toys.com/2026/12/22/best-macbook-deals-arriving-before-christmas/",
-      "source": "9to5Toys",
-      "category": "Saat",
-      "price": 500.0,
-      "published": "Wed, 23 Dec 2026 01:20:00 +0000",
-      "seen": "2026-12-23T10:12:58.415863+00:00"
-    },
-    {
-      "title": "Giant 50% discount hits Sony’s ULT Field 1 portable speaker",
-      "url": "https://9to5toys.com/2026/12/22/giant-discount-hits-sony-bass-boosting-ult-field-1-portable-speaker/",
-      "source": "9to5Toys",
-      "category": "Elektronik",
-      "price": null,
-      "published": "Wed, 23 Dec 2026 02:33:00 +0000",
-      "seen": "2026-12-23T10:12:58.415837+00:00"
     },
     {
       "title": "AOC ACS4311 Portable Bluetooth Speaker (White) $15",
@@ -4934,474 +5402,6 @@
       "price": 15.3,
       "published": "Fri, 18 Dec 2026 15:10:16 +0000",
       "seen": "2026-12-18T17:43:58.778297+00:00"
-    },
-    {
-      "title": "Masters of the Universe Skeletor Mask w/ Phrases & Laughs (2026 Movie) $7.70",
-      "url": "https://slickdeals.net/f/20546556-masters-of-the-universe-2026-movie-skeletor-mask-with-10-sounds-6-59?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 7.7,
-      "published": "Fri, 18 Dec 2026 15:23:18 +0000",
-      "seen": "2026-12-18T17:43:58.778277+00:00"
-    },
-    {
-      "title": "The Last of Us: Part I (PS5) $20 + Free S&H",
-      "url": "https://slickdeals.net/f/20552208-the-last-of-us-part-i-playstation-5-19-99-at-best-buy?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 20.0,
-      "published": "Fri, 18 Dec 2026 15:23:45 +0000",
-      "seen": "2026-12-18T17:43:58.778260+00:00"
-    },
-    {
-      "title": "Select Lego Minecraft Sets 20% Off: 233-pc Minecraft Chicken Farm (21585) $15.95 & More + Free S&H",
-      "url": "https://slickdeals.net/f/20540754-save-20-on-select-minecraft-lego-building-sets-bestbuy-com?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Oyuncak",
-      "price": 15.95,
-      "published": "Fri, 18 Dec 2026 15:24:40 +0000",
-      "seen": "2026-12-18T17:43:58.778243+00:00"
-    },
-    {
-      "title": "Nike Women's NikeCourt Zoom Lite 3 Tennis Shoes (White/Metallic Silver) $33 + Free S&H",
-      "url": "https://slickdeals.net/f/20542311-nike-women-s-nikecourt-zoom-lite-3-tennis-shoes-white-metallic-silver-33-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Giyim",
-      "price": 33.0,
-      "published": "Fri, 18 Dec 2026 15:25:28 +0000",
-      "seen": "2026-12-18T17:43:58.778228+00:00"
-    },
-    {
-      "title": "Snaptain K30 Mini 720p HD Camera Drone w/ Remote Controller (White) $50 + Free S&H",
-      "url": "https://slickdeals.net/f/20550303-snaptain-k30-mini-720p-hd-camera-drone-w-remote-controller-white-49-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 50.0,
-      "published": "Fri, 18 Dec 2026 15:31:55 +0000",
-      "seen": "2026-12-18T17:43:58.778212+00:00"
-    },
-    {
-      "title": "$100 Google Play Gift Card (Physical Card) + $10 Amazon Gift Card $100 + Free S&H",
-      "url": "https://slickdeals.net/f/20553456-ac-100-100-google-play-gift-card-us-only-10-amazon-gift-card-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 100.0,
-      "published": "Fri, 18 Dec 2026 15:33:02 +0000",
-      "seen": "2026-12-18T17:43:58.778187+00:00"
-    },
-    {
-      "title": "Select Accts: 10-Pk 8-Ct 3.5-Oz Nutter Butter Peanut Butter Sandwich Cookies $6.60 w/ S&S",
-      "url": "https://slickdeals.net/f/20552343-10-pack-3-5-oz-nutter-butter-king-size-peanut-butter-sandwich-cookies-6-60-0-66-each-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 6.6,
-      "published": "Fri, 18 Dec 2026 15:39:11 +0000",
-      "seen": "2026-12-18T17:43:58.778168+00:00"
-    },
-    {
-      "title": "LongBay Men's Memory Foam Indoor Slippers (Various) $10",
-      "url": "https://slickdeals.net/f/20537298-longbay-men-s-memory-foam-indoor-slippers-various-10?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 10.0,
-      "published": "Fri, 18 Dec 2026 15:39:56 +0000",
-      "seen": "2026-12-18T17:43:58.778145+00:00"
-    },
-    {
-      "title": "3.4-oz Neutrogena Ultra Gentle Daily Face Moisturizer (Fragrance-Free) $4 w/ S&S",
-      "url": "https://slickdeals.net/f/20536686-3-4-oz-neutrogena-ultra-gentle-daily-face-moisturizer-fragrance-free-4-01-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Kozmetik",
-      "price": 4.0,
-      "published": "Fri, 18 Dec 2026 15:57:50 +0000",
-      "seen": "2026-12-18T17:43:58.778125+00:00"
-    },
-    {
-      "title": "Radiohead \"Kid A\" (2LP Vinyl + MP3 Album) $28",
-      "url": "https://slickdeals.net/f/20543355-radiohead-kid-a-2lp-vinyl-mp3-album-28-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 28.0,
-      "published": "Fri, 18 Dec 2026 16:08:12 +0000",
-      "seen": "2026-12-18T17:43:58.778100+00:00"
-    },
-    {
-      "title": "200-Pc Sunxeke Self-Drilling Drywall Anchors & Screws Kit $4.50",
-      "url": "https://slickdeals.net/f/20553138-200-piece-sunxeke-self-drilling-drywall-anchors-screws-kit-4-49-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 4.5,
-      "published": "Fri, 18 Dec 2026 16:21:29 +0000",
-      "seen": "2026-12-18T17:43:58.778074+00:00"
-    },
-    {
-      "title": "2-oz Melinda's Hot Sauce (various) 2 for $1",
-      "url": "https://slickdeals.net/f/20546547-melinda-s-hot-sauce-2oz-2-for-1-or-less?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 1.0,
-      "published": "Fri, 18 Dec 2026 16:34:19 +0000",
-      "seen": "2026-12-18T17:43:58.778053+00:00"
-    },
-    {
-      "title": "62-Ct Finish Powerball Ultimate Quantum Infinity Shine Dishwasher Tabs (Fresh) $10.15 w/ S&S",
-      "url": "https://slickdeals.net/f/20553654-sns-ac-10-17-or-9-32-62-ct-finish-powerball-ultimate-quantum-infinity-shine-dishwasher-tabs-fresh-at-amazon-16-4-each?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 10.15,
-      "published": "Fri, 18 Dec 2026 16:39:44 +0000",
-      "seen": "2026-12-18T17:43:58.778032+00:00"
-    },
-    {
-      "title": "3-Pc RYOBI Impact Rated Bit Holder Set $4.95 + Free S&H",
-      "url": "https://slickdeals.net/f/20550402-ryobi-impact-rated-bit-holder-set-3-piece-5?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 4.95,
-      "published": "Fri, 18 Dec 2026 16:54:33 +0000",
-      "seen": "2026-12-18T17:43:58.778007+00:00"
-    },
-    {
-      "title": "Noah & Paw Dog & Cat Sling Carrier for XS/Small Pets 3-10-lbs (Grey Twill) $21.10",
-      "url": "https://slickdeals.net/f/20544477-noah-paw-dog-cat-sling-carrier-for-xs-small-pets-3-10-lbs-grey-twill-21-11-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 21.1,
-      "published": "Fri, 18 Dec 2026 16:57:56 +0000",
-      "seen": "2026-12-18T17:43:58.777986+00:00"
-    },
-    {
-      "title": "Fanttik S1 Pro Cordless Electric Screwdriver w/ 16 Bits & Case $30 + Free S&H",
-      "url": "https://slickdeals.net/f/20552151-fanttik-s1-pro-220-rpm-cordless-electric-screwdriver-w-16-piece-s2-bit-set-magnetic-case-29-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 30.0,
-      "published": "Fri, 18 Dec 2026 17:11:33 +0000",
-      "seen": "2026-12-18T17:43:58.777960+00:00"
-    },
-    {
-      "title": "3-Pk D'Addario XT Nickel Coated Electric Strings (XTE1046-3P 10-46) $10.35 w/ S&S",
-      "url": "https://slickdeals.net/f/20554278-sns-10-34-or-9-77-d-addario-xt-nickel-coated-electric-strings-xte1046-3p-10-46-3-pack-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Giyim",
-      "price": 10.35,
-      "published": "Fri, 18 Dec 2026 17:22:35 +0000",
-      "seen": "2026-12-18T17:43:58.777913+00:00"
-    },
-    {
-      "title": "This smart touchscreen kitchen scale logs entries offline and syncs them to Apple Health later, now $49.50",
-      "url": "https://9to5toys.com/2026/12/16/renpho-smart-touchscreen-kitchen-scale/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 49.5,
-      "published": "Wed, 16 Dec 2026 16:51:43 +0000",
-      "seen": "2026-12-18T09:42:59.934688+00:00"
-    },
-    {
-      "title": "Eve’s Aqua HomeKit smart water controller makes a great gift at $105 (Reg. $150), more",
-      "url": "https://9to5toys.com/2026/12/16/eve-aqua-homekit-smart-water-controller-2/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 105.0,
-      "published": "Wed, 16 Dec 2026 16:54:06 +0000",
-      "seen": "2026-12-18T09:42:59.934665+00:00"
-    },
-    {
-      "title": "iOttie puts Find My in a pocketable 25W 3-in-1 charging station at $91 (Reg. $130)",
-      "url": "https://9to5toys.com/2026/12/16/iottie-qi2-25w-charging-station/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 91.0,
-      "published": "Wed, 16 Dec 2026 16:55:11 +0000",
-      "seen": "2026-12-18T09:42:59.934644+00:00"
-    },
-    {
-      "title": "Fanttik’s slim V10 APEX car vacuum hits $60 ahead of holiday road trips (Reg. $110)",
-      "url": "https://9to5toys.com/2026/12/16/fanttik-v10-apex-4-in-1-vacuum/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 60.0,
-      "published": "Wed, 16 Dec 2026 17:02:21 +0000",
-      "seen": "2026-12-18T09:42:59.934620+00:00"
-    },
-    {
-      "title": "Compact and colorful electric standing desks fall as low as $76 (Up to 33% off)",
-      "url": "https://9to5toys.com/2026/12/16/huanuo-adjustable-electric-standing-desk/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 76.0,
-      "published": "Wed, 16 Dec 2026 17:02:56 +0000",
-      "seen": "2026-12-18T09:42:59.934597+00:00"
-    },
-    {
-      "title": "Apple TV complete series sale now live: Over 180 shows up to 78% off today",
-      "url": "https://9to5toys.com/2026/12/16/apple-tv-movie-deals-south-park-seasons-1-10/",
-      "source": "9to5Toys",
-      "category": "Elektronik",
-      "price": null,
-      "published": "Wed, 16 Dec 2026 17:29:59 +0000",
-      "seen": "2026-12-18T09:42:59.934573+00:00"
-    },
-    {
-      "title": "Apple’s most affordable MacBook now $80 off: Neo holiday deals live today",
-      "url": "https://9to5toys.com/2026/12/16/apple-most-affordable-macbook-neo-holiday-deals/",
-      "source": "9to5Toys",
-      "category": "Elektronik",
-      "price": 80.0,
-      "published": "Wed, 16 Dec 2026 17:38:00 +0000",
-      "seen": "2026-12-18T09:42:59.934558+00:00"
-    },
-    {
-      "title": "Roborock’s 2026 Qrevo 2 Pro robot vac + mop back to $450 all-time low from Black Friday (Up to $350 off), more",
-      "url": "https://9to5toys.com/2026/12/16/roborock-2026-qrevo-2-pro-robot-vacuum-and-mop/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 450.0,
-      "published": "Wed, 16 Dec 2026 18:03:49 +0000",
-      "seen": "2026-12-18T09:42:59.934541+00:00"
-    },
-    {
-      "title": "First deal now live on Satechi’s latest 240W ChargeView Desktop Charger w/ display at $120",
-      "url": "https://9to5toys.com/2026/12/16/first-deal-satechi-240w-chargeview-desktop-charger/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 120.0,
-      "published": "Wed, 16 Dec 2026 18:42:29 +0000",
-      "seen": "2026-12-18T09:42:59.934520+00:00"
-    },
-    {
-      "title": "Most affordable M5 MacBook Air back to Black Friday pricing at under $1,000 w/ holiday delivery",
-      "url": "https://9to5toys.com/2026/12/16/most-affordable-m5-macbook-air-black-friday-pricing-holiday-delivery/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 1000.0,
-      "published": "Wed, 16 Dec 2026 18:49:22 +0000",
-      "seen": "2026-12-18T09:42:59.934497+00:00"
-    },
-    {
-      "title": "Holiday delivery windows closing quick: Here are the deals we are scoring before it’s too late",
-      "url": "https://9to5toys.com/2026/12/16/apple-accessories-and-device-deals/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": null,
-      "published": "Wed, 16 Dec 2026 19:40:12 +0000",
-      "seen": "2026-12-18T09:42:59.934475+00:00"
-    },
-    {
-      "title": "Mid-week Android app deals and freebies: Buster Carrot Town, Seabeard, Frame Agent, more",
-      "url": "https://9to5toys.com/2026/12/16/todays-highlight-google-play-deals-62/",
-      "source": "9to5Toys",
-      "category": "Saat",
-      "price": null,
-      "published": "Wed, 16 Dec 2026 19:50:04 +0000",
-      "seen": "2026-12-18T09:42:59.934450+00:00"
-    },
-    {
-      "title": "Tackle wet and dry cleanups with this 20V 2.1-gallon Worx cordless vacuum at $89",
-      "url": "https://9to5toys.com/2026/12/16/worx-20v-cordless-wet-dry-vacuum/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 89.0,
-      "published": "Wed, 16 Dec 2026 20:50:50 +0000",
-      "seen": "2026-12-18T09:42:59.934441+00:00"
-    },
-    {
-      "title": "Most affordable current-gen Apple Watch still shipping for Christmas from $179 (All-time low)",
-      "url": "https://9to5toys.com/2026/12/16/most-affordable-current-apple-watch-christmas-deal/",
-      "source": "9to5Toys",
-      "category": "Saat",
-      "price": 179.0,
-      "published": "Wed, 16 Dec 2026 21:01:37 +0000",
-      "seen": "2026-12-18T09:42:59.934416+00:00"
-    },
-    {
-      "title": "JBL speakers, headphones, more up to 57% off: 2026 PartyBox 330 speaker at $550 ($80 off), others from $20",
-      "url": "https://9to5toys.com/2026/12/16/jbl-speakers-headphones-2026-partybox-330/",
-      "source": "9to5Toys",
-      "category": "Elektronik",
-      "price": 550.0,
-      "published": "Wed, 16 Dec 2026 21:36:26 +0000",
-      "seen": "2026-12-18T09:42:59.934407+00:00"
-    },
-    {
-      "title": "Bluetti’s 2026 Elite 100 Mini 1,005Wh power station hits new $379 low with exclusive holiday savings",
-      "url": "https://9to5toys.com/2026/12/16/bluetti-2026-elite-100-mini-1005wh-power-station/",
-      "source": "9to5Toys",
-      "category": "Oyuncak",
-      "price": 379.0,
-      "published": "Wed, 16 Dec 2026 22:28:24 +0000",
-      "seen": "2026-12-18T09:42:59.934389+00:00"
-    },
-    {
-      "title": "EGO’s 8-inch cordless auger is ready for winter ice fishing + spring landscaping at a $449 2026 low ($210 off)",
-      "url": "https://9to5toys.com/2026/12/16/ego-8-inch-cordless-auger/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 449.0,
-      "published": "Wed, 16 Dec 2026 22:54:43 +0000",
-      "seen": "2026-12-18T09:42:59.934377+00:00"
-    },
-    {
-      "title": "Best Buy 12 Days of Gaming: PS5, Switch 2, and Xbox deals for 24 hours only [Day 11 now live]",
-      "url": "https://9to5toys.com/2026/12/17/best-buy-12-days-gaming-2026-now-live/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": null,
-      "published": "Thu, 17 Dec 2026 10:30:00 +0000",
-      "seen": "2026-12-18T09:42:59.934354+00:00"
-    },
-    {
-      "title": "Rare deals hit 2026 Google Fitbit Air and Edge, now at Amazon all-time lows(More from $11)",
-      "url": "https://9to5toys.com/2026/12/17/rare-deals-hit-2026-google-fitbit-air-edge/",
-      "source": "9to5Toys",
-      "category": "Saat",
-      "price": 11.0,
-      "published": "Thu, 17 Dec 2026 11:13:14 +0000",
-      "seen": "2026-12-18T09:42:59.934334+00:00"
-    },
-    {
-      "title": "Apple Watch Series 12 back at Black Friday all-time lows for today only ($100 off)",
-      "url": "https://9to5toys.com/2026/12/17/apple-watch-series-12-best-price-holiday/",
-      "source": "9to5Toys",
-      "category": "Saat",
-      "price": 100.0,
-      "published": "Thu, 17 Dec 2026 11:28:36 +0000",
-      "seen": "2026-12-18T09:42:59.934322+00:00"
-    },
-    {
-      "title": "M5 MacBook Air back at $999 Black Friday price with holiday delivery (Up to $400 off)",
-      "url": "https://9to5toys.com/2026/12/17/m5-macbook-air-best-deal-delivery/",
-      "source": "9to5Toys",
-      "category": "Saat",
-      "price": 999.0,
-      "published": "Thu, 17 Dec 2026 11:41:02 +0000",
-      "seen": "2026-12-18T09:42:59.934312+00:00"
-    },
-    {
-      "title": "All-new Ceramic Apple Watch Series 12 hits best price ever at $110 off w/ holiday delivery",
-      "url": "https://9to5toys.com/2026/12/17/new-pearl-white-ceramic-apple-watch-12-best-price-ever/",
-      "source": "9to5Toys",
-      "category": "Saat",
-      "price": 110.0,
-      "published": "Thu, 17 Dec 2026 12:04:44 +0000",
-      "seen": "2026-12-18T09:42:59.934302+00:00"
-    },
-    {
-      "title": "Best Buy 24 Days of Deals Day 17: $100 off Apple Watch Series 12, Shokz OpenDots ONE earbuds 50% off, more",
-      "url": "https://9to5toys.com/2026/12/17/best-buy-24-days-of-deals-day-17-100-off-apple-watch-series-12-more/",
-      "source": "9to5Toys",
-      "category": "Saat",
-      "price": 100.0,
-      "published": "Thu, 17 Dec 2026 12:19:14 +0000",
-      "seen": "2026-12-18T09:42:59.934288+00:00"
-    },
-    {
-      "title": "Belkin’s 25W Pixel/Galaxy 3-in-1 UltraCharge Dock hits $43 Amazon all-time low, more",
-      "url": "https://9to5toys.com/2026/12/17/belkin-25w-pixel-galaxy-ultracharge-dock/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 43.0,
-      "published": "Thu, 17 Dec 2026 12:44:30 +0000",
-      "seen": "2026-12-18T09:42:59.934277+00:00"
-    },
-    {
-      "title": "Official Super Mario Galaxy Yoshi figure now just $5 Prime shipped (Up to 62% off)",
-      "url": "https://9to5toys.com/2026/12/17/yoshi-5-inch-super-mario-figure/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 5.0,
-      "published": "Thu, 17 Dec 2026 13:12:03 +0000",
-      "seen": "2026-12-18T09:42:59.934256+00:00"
-    },
-    {
-      "title": "Don’t miss this RTX 5070 GIGABYTE gaming laptop while it’s down to $1,140 (Today only, $460 off)",
-      "url": "https://9to5toys.com/2026/12/17/rtx-5070-gigabyte-gaming-laptop-down-to-1140-today/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": 1140.0,
-      "published": "Thu, 17 Dec 2026 13:23:43 +0000",
-      "seen": "2026-12-18T09:42:59.934231+00:00"
-    },
-    {
-      "title": "26\" Noah & Paw Collapsible Soft Dog Crate (Black) $56.90 or less + Free S&H",
-      "url": "https://slickdeals.net/f/20544393-26-noah-paw-collapsible-soft-dog-crate-black-56-89-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 56.9,
-      "published": "Fri, 18 Dec 2026 07:13:23 +0000",
-      "seen": "2026-12-18T09:42:59.857194+00:00"
-    },
-    {
-      "title": "4-Pk 28-Oz Method All-Purpose Cleaner Spray (Pink Grapefruit) $8.80 w/ S&S",
-      "url": "https://slickdeals.net/f/20546280-4-pack-28-oz-method-all-purpose-cleaner-spray-pink-grapefruit-8-82-2-21-each-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 8.8,
-      "published": "Fri, 18 Dec 2026 07:27:09 +0000",
-      "seen": "2026-12-18T09:42:59.857178+00:00"
-    },
-    {
-      "title": "FRISCO Holiday Themed Pet Toys, Apparel, Houses, Scratch Posts & More 50% Off + Free S&H on $49+",
-      "url": "https://slickdeals.net/f/20535690-50-off-frisco-holiday-themed-toys-apparel-houses-scratch-posts-etc-for-cats-and-dog-at-chewy?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Oyuncak",
-      "price": 49.0,
-      "published": "Fri, 18 Dec 2026 07:40:09 +0000",
-      "seen": "2026-12-18T09:42:59.857162+00:00"
-    },
-    {
-      "title": "Apple AirPods Max 2 Wireless Over-Ear Headphones (Various) $399 + Free S&H",
-      "url": "https://slickdeals.net/f/20552259-apple-airpods-max-2-usb-c-various-399-best-buy?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Elektronik",
-      "price": 399.0,
-      "published": "Fri, 18 Dec 2026 07:55:03 +0000",
-      "seen": "2026-12-18T09:42:59.857152+00:00"
-    },
-    {
-      "title": "Battlestar Galactica: The Complete Series (Digital HD TV Show) $20",
-      "url": "https://slickdeals.net/f/20547381-battlestar-galactica-the-complete-series-2005-digital-hd-tv-show-19-99-via-appletv?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 20.0,
-      "published": "Fri, 18 Dec 2026 08:02:25 +0000",
-      "seen": "2026-12-18T09:42:59.857139+00:00"
-    },
-    {
-      "title": "Middle-Earth: Shadow of Mordor Game of the Year Edition (Switch 2 Digital Download) $5",
-      "url": "https://slickdeals.net/f/20549814-4-99-middle-earth-shadow-of-mordor-game-of-the-year-edition-nintendo-switch-2-digital-download?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 5.0,
-      "published": "Fri, 18 Dec 2026 08:02:49 +0000",
-      "seen": "2026-12-18T09:42:59.857124+00:00"
-    },
-    {
-      "title": "145-Pc Amazon Basics Mechanic's Socket Tool Set $41.90 + Free S&H",
-      "url": "https://slickdeals.net/f/20545251-145-piece-amazon-basics-mechanic-s-socket-tool-set-w-case-amz1701-41-91-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 41.9,
-      "published": "Fri, 18 Dec 2026 08:05:04 +0000",
-      "seen": "2026-12-18T09:42:59.857108+00:00"
-    },
-    {
-      "title": "Star Wars Battlefront II: Celebration Edition (PC Digital Download) $4",
-      "url": "https://slickdeals.net/f/20550759-star-wars-battlefront-ii-celebration-edition-pc-game-3-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 4.0,
-      "published": "Fri, 18 Dec 2026 08:05:45 +0000",
-      "seen": "2026-12-18T09:42:59.857092+00:00"
-    },
-    {
-      "title": "$100 Microsoft Xbox eGift Card (Email Delivery) $85",
-      "url": "https://slickdeals.net/f/20546988-85-xbox-100-gift-card-email-delivery-at-newegg?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 100.0,
-      "published": "Fri, 18 Dec 2026 08:07:59 +0000",
-      "seen": "2026-12-18T09:42:59.857076+00:00"
     }
   ]
 }
