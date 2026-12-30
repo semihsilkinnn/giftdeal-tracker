@@ -1,17 +1,8 @@
 {
-  "updated": "2026-12-30T17:03:50.639767+00:00",
+  "updated": "2026-12-30T23:40:12.958207+00:00",
   "successful_feeds": 2,
   "feeds_total": 2,
   "deals": [
-    {
-      "title": "Here’s 225 of the best iOS game deals you can play over the holidays this year",
-      "url": "https://9to5toys.com/2026/12/25/app-store-deals-final-fantasy-iii-3d-remake/",
-      "source": "9to5Toys",
-      "category": "Diğer",
-      "price": null,
-      "published": "Fri, 25 Dec 2026 09:53:45 +0000",
-      "seen": "2026-12-30T17:03:50.639691+00:00"
-    },
     {
       "title": "End of year clearance deals hit Apple Watch Ultra 3 from $499 ($300 off)",
       "url": "https://9to5toys.com/2026/12/26/end-year-clearance-deals-apple-watch-ultra-3/",
@@ -19,7 +10,7 @@
       "category": "Saat",
       "price": 499.0,
       "published": "Sat, 26 Dec 2026 11:15:50 +0000",
-      "seen": "2026-12-30T17:03:50.639668+00:00"
+      "seen": "2026-12-30T23:40:12.958163+00:00"
     },
     {
       "title": "Amazon end of year sale: Echo speakers, smart displays, and more up to 58% off with deals from $18",
@@ -28,7 +19,7 @@
       "category": "Elektronik",
       "price": 18.0,
       "published": "Sat, 26 Dec 2026 11:47:01 +0000",
-      "seen": "2026-12-30T17:03:50.639657+00:00"
+      "seen": "2026-12-30T23:40:12.958156+00:00"
     },
     {
       "title": "Apple Watch Series 12 now back at Black Friday all-time lows from $299 ($100 off)",
@@ -37,7 +28,7 @@
       "category": "Saat",
       "price": 299.0,
       "published": "Sun, 27 Dec 2026 11:26:34 +0000",
-      "seen": "2026-12-30T17:03:50.639635+00:00"
+      "seen": "2026-12-30T23:40:12.958139+00:00"
     },
     {
       "title": "All-new Amazon Fire TV Stick 4K drops back to $25 (58% off), more from $18",
@@ -46,7 +37,7 @@
       "category": "Elektronik",
       "price": 25.0,
       "published": "Sun, 27 Dec 2026 11:40:06 +0000",
-      "seen": "2026-12-30T17:03:50.639626+00:00"
+      "seen": "2026-12-30T23:40:12.958133+00:00"
     },
     {
       "title": "Upgrade your setup with Satechi’s Space Black metal 3-in-1 MagSafe charging stand at 20% off",
@@ -55,7 +46,7 @@
       "category": "Diğer",
       "price": null,
       "published": "Sun, 27 Dec 2026 11:56:36 +0000",
-      "seen": "2026-12-30T17:03:50.639609+00:00"
+      "seen": "2026-12-30T23:40:12.958120+00:00"
     },
     {
       "title": "Best Buy Year-End Deals of the Day: COD Modern Warfare 4 35% off, LG, Samsung, more",
@@ -64,7 +55,7 @@
       "category": "Diğer",
       "price": null,
       "published": "Sun, 27 Dec 2026 12:00:00 +0000",
-      "seen": "2026-12-30T17:03:50.639586+00:00"
+      "seen": "2026-12-30T23:40:12.958097+00:00"
     },
     {
       "title": "Anker’s 100W 3-port charger with display and touch-control is back to its Black Friday price at $46",
@@ -73,7 +64,7 @@
       "category": "Elektronik",
       "price": 46.0,
       "published": "Sun, 27 Dec 2026 12:44:00 +0000",
-      "seen": "2026-12-30T17:03:50.639559+00:00"
+      "seen": "2026-12-30T23:40:12.958077+00:00"
     },
     {
       "title": "Anker’s latest 4-in-1 Universal Charger with onboard display drops back to $60 Black Friday price",
@@ -82,7 +73,7 @@
       "category": "Elektronik",
       "price": 60.0,
       "published": "Mon, 28 Dec 2026 11:04:02 +0000",
-      "seen": "2026-12-30T17:03:50.639538+00:00"
+      "seen": "2026-12-30T23:40:12.958058+00:00"
     },
     {
       "title": "Latest Ceramic Apple Watch Series 12 now $100 off, more from $299",
@@ -91,7 +82,7 @@
       "category": "Saat",
       "price": 100.0,
       "published": "Mon, 28 Dec 2026 11:29:56 +0000",
-      "seen": "2026-12-30T17:03:50.639519+00:00"
+      "seen": "2026-12-30T23:40:12.958043+00:00"
     },
     {
       "title": "Best Buy Year-End Deals of the Day: MSI Claw 8 handheld $250 off, Lenovo IdeaPad $350 off, more from $13",
@@ -100,7 +91,7 @@
       "category": "Diğer",
       "price": 250.0,
       "published": "Mon, 28 Dec 2026 11:54:51 +0000",
-      "seen": "2026-12-30T17:03:50.639509+00:00"
+      "seen": "2026-12-30T23:40:12.958036+00:00"
     },
     {
       "title": "Amazon updates giant Winter sale: Apple Watch $100 off, Fitbit, daily deals, more",
@@ -109,7 +100,7 @@
       "category": "Saat",
       "price": 100.0,
       "published": "Mon, 28 Dec 2026 12:38:18 +0000",
-      "seen": "2026-12-30T17:03:50.639481+00:00"
+      "seen": "2026-12-30T23:40:12.958008+00:00"
     },
     {
       "title": "Hit those 2027 fitness goals w/ Google’s latest Fitbit and Pixel Watch releases up to $100 off",
@@ -118,7 +109,7 @@
       "category": "Saat",
       "price": 100.0,
       "published": "Mon, 28 Dec 2026 13:01:15 +0000",
-      "seen": "2026-12-30T17:03:50.639471+00:00"
+      "seen": "2026-12-30T23:40:12.957999+00:00"
     },
     {
       "title": "Monday’s iOS app deals and freebies: Sea Fantasy, Afterplace, Death Worm, more",
@@ -127,7 +118,7 @@
       "category": "Saat",
       "price": null,
       "published": "Mon, 28 Dec 2026 13:39:13 +0000",
-      "seen": "2026-12-30T17:03:50.639461+00:00"
+      "seen": "2026-12-30T23:40:12.957992+00:00"
     },
     {
       "title": "Tested: Bambu Lab’s A2L 3D printer might be the ultimate gift for DIY enthusiasts",
@@ -136,7 +127,7 @@
       "category": "Diğer",
       "price": null,
       "published": "Mon, 28 Dec 2026 14:00:00 +0000",
-      "seen": "2026-12-30T17:03:50.639449+00:00"
+      "seen": "2026-12-30T23:40:12.957981+00:00"
     },
     {
       "title": "Get up to 1,980 PSI cleaning power with this compact 13A Worx electric pressure washer at a $100 2026 low ($60 off)",
@@ -145,7 +136,7 @@
       "category": "Diğer",
       "price": 100.0,
       "published": "Mon, 28 Dec 2026 14:57:12 +0000",
-      "seen": "2026-12-30T17:03:50.639424+00:00"
+      "seen": "2026-12-30T23:40:12.957941+00:00"
     },
     {
       "title": "Get reliable power support from Anker’s compact 1,024Wh C1000 Gen2 station at $530 ($170 off), more",
@@ -154,7 +145,7 @@
       "category": "Elektronik",
       "price": 530.0,
       "published": "Mon, 28 Dec 2026 15:42:49 +0000",
-      "seen": "2026-12-30T17:03:50.639399+00:00"
+      "seen": "2026-12-30T23:40:12.957916+00:00"
     },
     {
       "title": "Grab Anker’s eufyCam S4 4K triple-laser PTZ solar 4-cam kit + smart display back at its $1,140 low (Today only)",
@@ -163,7 +154,7 @@
       "category": "Elektronik",
       "price": 1140.0,
       "published": "Mon, 28 Dec 2026 16:46:44 +0000",
-      "seen": "2026-12-30T17:03:50.639378+00:00"
+      "seen": "2026-12-30T23:40:12.957896+00:00"
     },
     {
       "title": "Monday’s Android app deals and freebies: Thronefall, Lara Croft, Down in Bermuda, more",
@@ -172,7 +163,7 @@
       "category": "Diğer",
       "price": null,
       "published": "Mon, 28 Dec 2026 17:00:00 +0000",
-      "seen": "2026-12-30T17:03:50.639353+00:00"
+      "seen": "2026-12-30T23:40:12.957874+00:00"
     },
     {
       "title": "Give your whole team GPT, Claude, and Gemini with 1min AI for life at $65 ($540 value)",
@@ -181,7 +172,7 @@
       "category": "Diğer",
       "price": 65.0,
       "published": "Mon, 28 Dec 2026 18:16:00 +0000",
-      "seen": "2026-12-30T17:03:50.639329+00:00"
+      "seen": "2026-12-30T23:40:12.957850+00:00"
     },
     {
       "title": "Get your Windows workstation ready for 2027 with Microsoft Office Pro Plus at $40 (Reg. $250)",
@@ -190,7 +181,7 @@
       "category": "Diğer",
       "price": 40.0,
       "published": "Mon, 28 Dec 2026 19:13:00 +0000",
-      "seen": "2026-12-30T17:03:50.639309+00:00"
+      "seen": "2026-12-30T23:40:12.957830+00:00"
     },
     {
       "title": "Lifetime access to 1TB of cloud storage down at $150 ($810 value)",
@@ -199,7 +190,7 @@
       "category": "Diğer",
       "price": 150.0,
       "published": "Mon, 28 Dec 2026 20:06:00 +0000",
-      "seen": "2026-12-30T17:03:50.639286+00:00"
+      "seen": "2026-12-30T23:40:12.957808+00:00"
     },
     {
       "title": "Best Buy Year-End Deals of the Day: HP and ASUS laptops up to $900 off, Google TV projector, more",
@@ -208,7 +199,7 @@
       "category": "Diğer",
       "price": 900.0,
       "published": "Tue, 29 Dec 2026 10:37:33 +0000",
-      "seen": "2026-12-30T17:03:50.639269+00:00"
+      "seen": "2026-12-30T23:40:12.957792+00:00"
     },
     {
       "title": "Score Apple’s most affordable PROLED XDR MacBook Pro at $164 off before it’s gone",
@@ -217,7 +208,7 @@
       "category": "Diğer",
       "price": 164.0,
       "published": "Tue, 29 Dec 2026 10:52:30 +0000",
-      "seen": "2026-12-30T17:03:50.639242+00:00"
+      "seen": "2026-12-30T23:40:12.957763+00:00"
     },
     {
       "title": "Apple Watch Series 12 now $100 off to help hit those 2027 fitness goals, deals from $299",
@@ -226,7 +217,7 @@
       "category": "Saat",
       "price": 100.0,
       "published": "Tue, 29 Dec 2026 11:25:20 +0000",
-      "seen": "2026-12-30T17:03:50.639221+00:00"
+      "seen": "2026-12-30T23:40:12.957742+00:00"
     },
     {
       "title": "Satechi’s Apple-style Thunderbolt 5 CubeDock upgrades your 2027 setup at $80 off",
@@ -235,7 +226,7 @@
       "category": "Diğer",
       "price": 80.0,
       "published": "Tue, 29 Dec 2026 12:06:29 +0000",
-      "seen": "2026-12-30T17:03:50.639211+00:00"
+      "seen": "2026-12-30T23:40:12.957735+00:00"
     },
     {
       "title": "This Apple Studio Display XDR just hit the Amazon all-time low at $300 off (Or $540 off via Apple Refurb)",
@@ -244,7 +235,7 @@
       "category": "Diğer",
       "price": 300.0,
       "published": "Tue, 29 Dec 2026 12:22:27 +0000",
-      "seen": "2026-12-30T17:03:50.639188+00:00"
+      "seen": "2026-12-30T23:40:12.957712+00:00"
     },
     {
       "title": "New Beats 360 ANC headphones with Black Knit Cushions drop back to all-time low at $100 off",
@@ -253,7 +244,7 @@
       "category": "Elektronik",
       "price": 100.0,
       "published": "Tue, 29 Dec 2026 12:53:42 +0000",
-      "seen": "2026-12-30T17:03:50.639166+00:00"
+      "seen": "2026-12-30T23:40:12.957690+00:00"
     },
     {
       "title": "Amazon’s new HomeView-style Echo Show 16 debuts at $155 off (All-time low)",
@@ -262,7 +253,7 @@
       "category": "Diğer",
       "price": 155.0,
       "published": "Tue, 29 Dec 2026 13:12:00 +0000",
-      "seen": "2026-12-30T17:03:50.639146+00:00"
+      "seen": "2026-12-30T23:40:12.957675+00:00"
     },
     {
       "title": "Land a physical copy of the Zelda Ocarina of Time remake down at $60 or less",
@@ -271,7 +262,7 @@
       "category": "Diğer",
       "price": 60.0,
       "published": "Tue, 29 Dec 2026 13:47:41 +0000",
-      "seen": "2026-12-30T17:03:50.639118+00:00"
+      "seen": "2026-12-30T23:40:12.957647+00:00"
     },
     {
       "title": "Today’s iOS app deals and freebies: Game of Thrones, Terraforming Mars, Labyrinth City, more",
@@ -280,7 +271,7 @@
       "category": "Diğer",
       "price": null,
       "published": "Tue, 29 Dec 2026 14:30:00 +0000",
-      "seen": "2026-12-30T17:03:50.639090+00:00"
+      "seen": "2026-12-30T23:40:12.957619+00:00"
     },
     {
       "title": "Get even more functionality from Worx’s Aerocart with this firewood carrier attachment down at $33",
@@ -289,7 +280,7 @@
       "category": "Diğer",
       "price": 33.0,
       "published": "Tue, 29 Dec 2026 14:47:07 +0000",
-      "seen": "2026-12-30T17:03:50.639064+00:00"
+      "seen": "2026-12-30T23:40:12.957592+00:00"
     },
     {
       "title": "Twelve South AirFly Drive Wireless CarPlay & Android Auto Adapter now starts from $29",
@@ -298,7 +289,7 @@
       "category": "Diğer",
       "price": 29.0,
       "published": "Tue, 29 Dec 2026 14:49:00 +0000",
-      "seen": "2026-12-30T17:03:50.639035+00:00"
+      "seen": "2026-12-30T23:40:12.957563+00:00"
     },
     {
       "title": "EGO’s 21-inch cordless Touch Drive lawn mower + 7.5Ah battery drops back to $599 2026 low at Amazon ($100 off)",
@@ -307,7 +298,7 @@
       "category": "Diğer",
       "price": 599.0,
       "published": "Tue, 29 Dec 2026 15:33:21 +0000",
-      "seen": "2026-12-30T17:03:50.639004+00:00"
+      "seen": "2026-12-30T23:40:12.957531+00:00"
     },
     {
       "title": "Make up to 150 cuts with Greenworks’ 48V (24V x 2) 14-inch cordless chainsaw kit at $179 (Reg. $215)",
@@ -316,7 +307,7 @@
       "category": "Diğer",
       "price": 179.0,
       "published": "Tue, 29 Dec 2026 16:00:20 +0000",
-      "seen": "2026-12-30T17:03:50.638980+00:00"
+      "seen": "2026-12-30T23:40:12.957507+00:00"
     },
     {
       "title": "MacBook Neo still sitting down at holiday pricing, all colors starting at $629",
@@ -325,7 +316,7 @@
       "category": "Diğer",
       "price": 629.0,
       "published": "Tue, 29 Dec 2026 16:28:00 +0000",
-      "seen": "2026-12-30T17:03:50.638955+00:00"
+      "seen": "2026-12-30T23:40:12.957482+00:00"
     },
     {
       "title": "EGO’s 24-inch two-stage cordless snow blower + 2x batteries hits $1,499 low, more at up to $200 off from $299",
@@ -334,7 +325,7 @@
       "category": "Diğer",
       "price": 1499.0,
       "published": "Tue, 29 Dec 2026 16:32:06 +0000",
-      "seen": "2026-12-30T17:03:50.638937+00:00"
+      "seen": "2026-12-30T23:40:12.957464+00:00"
     },
     {
       "title": "Today’s Android app deals and freebies: Rogue Gambit, Dune, more",
@@ -343,7 +334,7 @@
       "category": "Diğer",
       "price": null,
       "published": "Tue, 29 Dec 2026 17:24:00 +0000",
-      "seen": "2026-12-30T17:03:50.638911+00:00"
+      "seen": "2026-12-30T23:40:12.957438+00:00"
     },
     {
       "title": "Best Buy Year-End Deals of the Day: 15% off at Chipotle, $350 off laptops, air fryers, more",
@@ -352,7 +343,7 @@
       "category": "Diğer",
       "price": 350.0,
       "published": "Wed, 30 Dec 2026 11:01:00 +0000",
-      "seen": "2026-12-30T17:03:50.638888+00:00"
+      "seen": "2026-12-30T23:40:12.957414+00:00"
     },
     {
       "title": "Fast charge your new iPhone Duo with Apple’s Dynamic Power Adapter at over 25% off",
@@ -361,7 +352,7 @@
       "category": "Diğer",
       "price": null,
       "published": "Wed, 30 Dec 2026 11:38:12 +0000",
-      "seen": "2026-12-30T17:03:50.638857+00:00"
+      "seen": "2026-12-30T23:40:12.957389+00:00"
     },
     {
       "title": "Less than 48 hrs. left to land Amazon’s new Echo Show home hub with giant 16-inch display at $155 off",
@@ -370,7 +361,7 @@
       "category": "Diğer",
       "price": 155.0,
       "published": "Wed, 30 Dec 2026 12:27:58 +0000",
-      "seen": "2026-12-30T17:03:50.638832+00:00"
+      "seen": "2026-12-30T23:40:12.957364+00:00"
     },
     {
       "title": "Apple Watch Series 12 with new Dark Bronze Milanese Loop now $100 off, more from $299",
@@ -379,7 +370,7 @@
       "category": "Saat",
       "price": 100.0,
       "published": "Wed, 30 Dec 2026 12:47:14 +0000",
-      "seen": "2026-12-30T17:03:50.638798+00:00"
+      "seen": "2026-12-30T23:40:12.957343+00:00"
     },
     {
       "title": "Ends tomorrow: Secure the new Echo Time touchscreen smart speaker at $100 off",
@@ -388,7 +379,7 @@
       "category": "Elektronik",
       "price": 100.0,
       "published": "Wed, 30 Dec 2026 13:27:09 +0000",
-      "seen": "2026-12-30T17:03:50.638788+00:00"
+      "seen": "2026-12-30T23:40:12.957336+00:00"
     },
     {
       "title": "Score your Metroid Ravenous pre-order at a discount ahead of release next month",
@@ -397,7 +388,7 @@
       "category": "Diğer",
       "price": null,
       "published": "Wed, 30 Dec 2026 13:50:17 +0000",
-      "seen": "2026-12-30T17:03:50.638769+00:00"
+      "seen": "2026-12-30T23:40:12.957317+00:00"
     },
     {
       "title": "EcoFlow’s final 2026 flash sale drops 500W alternator charger to new $169 low, more at up to $1,183 off",
@@ -406,7 +397,7 @@
       "category": "Diğer",
       "price": 169.0,
       "published": "Wed, 30 Dec 2026 13:54:10 +0000",
-      "seen": "2026-12-30T17:03:50.638742+00:00"
+      "seen": "2026-12-30T23:40:12.957290+00:00"
     },
     {
       "title": "Mid-week iOS app deals and freebies: Rush Rally Origins. Dragon Lapis, Dino Rush, more",
@@ -415,7 +406,7 @@
       "category": "Saat",
       "price": null,
       "published": "Wed, 30 Dec 2026 14:06:39 +0000",
-      "seen": "2026-12-30T17:03:50.638715+00:00"
+      "seen": "2026-12-30T23:40:12.957262+00:00"
     },
     {
       "title": "Official Belkin Mandalorian and Grogu MagSafe Power Bank now down at $40",
@@ -424,7 +415,7 @@
       "category": "Diğer",
       "price": 40.0,
       "published": "Wed, 30 Dec 2026 14:18:06 +0000",
-      "seen": "2026-12-30T17:03:50.638705+00:00"
+      "seen": "2026-12-30T23:40:12.957254+00:00"
     },
     {
       "title": "Worx’s 8A corded 2-in-1 electric chainsaw + polesaw is back at an $80 low ($40 off)",
@@ -433,7 +424,7 @@
       "category": "Diğer",
       "price": 80.0,
       "published": "Wed, 30 Dec 2026 14:20:12 +0000",
-      "seen": "2026-12-30T17:03:50.638677+00:00"
+      "seen": "2026-12-30T23:40:12.957228+00:00"
     },
     {
       "title": "Skip the separate AI subs: AskAny puts 50+ models in one place for $28 (Reg. $499)",
@@ -442,7 +433,7 @@
       "category": "Diğer",
       "price": 28.0,
       "published": "Wed, 30 Dec 2026 15:51:54 +0000",
-      "seen": "2026-12-30T17:03:50.638651+00:00"
+      "seen": "2026-12-30T23:40:12.957202+00:00"
     },
     {
       "title": "Anker’s Apple-like Dynamic 65W Nano Charger is iPhone 18 Pro/Duo-ready at just $16 (38% off)",
@@ -451,7 +442,250 @@
       "category": "Elektronik",
       "price": 16.0,
       "published": "Wed, 30 Dec 2026 15:52:00 +0000",
-      "seen": "2026-12-30T17:03:50.638610+00:00"
+      "seen": "2026-12-30T23:40:12.957177+00:00"
+    },
+    {
+      "title": "Mid-week Android app deals and freebies: Reawait, Purrfect, Fishfolk, more",
+      "url": "https://9to5toys.com/2026/12/30/todays-android-app-deals/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": null,
+      "published": "Wed, 30 Dec 2026 17:22:00 +0000",
+      "seen": "2026-12-30T23:40:12.957145+00:00"
+    },
+    {
+      "title": "G Gradual Men's Jogger Sweatpants w/ 3 Zipper Pockets (Various) $15",
+      "url": "https://slickdeals.net/f/20461881-g-gradual-men-s-jogger-sweatpants-w-3-zipper-pockets-various-15?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 15.0,
+      "published": "Wed, 30 Dec 2026 20:42:59 +0000",
+      "seen": "2026-12-30T23:40:11.800769+00:00"
+    },
+    {
+      "title": "89-Pc LE PAON Portable Sewing Kit (Black) $3.50",
+      "url": "https://slickdeals.net/f/20608890-89-piece-sewing-kit-w-thread-buttons-scissors-needles-tape-measure-black-3-49-free-shipping-w-prime-or-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 3.5,
+      "published": "Wed, 30 Dec 2026 20:53:28 +0000",
+      "seen": "2026-12-30T23:40:11.800756+00:00"
+    },
+    {
+      "title": "3-Month Xbox Game Pass Ultimate Membership (Email Delivery) $52.60",
+      "url": "https://slickdeals.net/f/20607627-52-59-xbox-game-pass-ultimate-3-month-membership-email-delivery-newegg?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 52.6,
+      "published": "Wed, 30 Dec 2026 20:57:25 +0000",
+      "seen": "2026-12-30T23:40:11.800743+00:00"
+    },
+    {
+      "title": "Metallica: The Black Album Remastered (Audio CD w/ AutoRip MP3) $5",
+      "url": "https://slickdeals.net/f/20603883-5-metallica-the-black-album-remastered-audio-cd-w-autorip-mp3-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 5.0,
+      "published": "Wed, 30 Dec 2026 21:00:13 +0000",
+      "seen": "2026-12-30T23:40:11.800724+00:00"
+    },
+    {
+      "title": "Nike Men's: Air Force 1 NYvNY (White/Volt) or Kobe Air Force 1 Low (Grey/Green) $70 + Free S&H",
+      "url": "https://slickdeals.net/f/20605488-nike-men-s-air-force-1-nyvny-white-black-volt-kobe-air-force-1-low-vast-grey-green-69-99-each-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Giyim",
+      "price": 70.0,
+      "published": "Wed, 30 Dec 2026 21:13:17 +0000",
+      "seen": "2026-12-30T23:40:11.800711+00:00"
+    },
+    {
+      "title": "Joseph Abboud Men's Alan II Leather Cap Toe Lace-Up Boots (Cognac or Black) $55 + Free S&H",
+      "url": "https://slickdeals.net/f/20599410-joseph-abboud-alan-ii-men-s-leather-cap-toe-lace-up-boots-54-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Ayakkabı",
+      "price": 55.0,
+      "published": "Wed, 30 Dec 2026 21:15:50 +0000",
+      "seen": "2026-12-30T23:40:11.800702+00:00"
+    },
+    {
+      "title": "Anker Zolo 20,000mAh 30W USB-C Fast Charging Power Bank Travel Charger $36 + Free S&H",
+      "url": "https://slickdeals.net/f/20598009-35-99-anker-zolo-20-000mah-30w-usb-c-fast-charging-power-bank-travel-charger-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Elektronik",
+      "price": 36.0,
+      "published": "Wed, 30 Dec 2026 21:22:00 +0000",
+      "seen": "2026-12-30T23:40:11.800693+00:00"
+    },
+    {
+      "title": "80-Ct AmazonFresh Go For the Bold Coffee K-Cups (Dark Roast) $23.20 w/ S&S",
+      "url": "https://slickdeals.net/f/20596536-amazonfresh-go-for-the-bold-dark-roast-coffee-single-serve-cups-80-count-24-44?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 23.2,
+      "published": "Wed, 30 Dec 2026 21:23:36 +0000",
+      "seen": "2026-12-30T23:40:11.800681+00:00"
+    },
+    {
+      "title": "Everyfun Double Hammock w/ Heavy-Duty Steel Stand (Rainbow) $50 + Free S&H",
+      "url": "https://slickdeals.net/f/20603439-double-hammock-with-steel-stand-perfect-for-indoor-and-outdoor-patio-49-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 50.0,
+      "published": "Wed, 30 Dec 2026 21:34:42 +0000",
+      "seen": "2026-12-30T23:40:11.800663+00:00"
+    },
+    {
+      "title": "Tavaleu Women's Knit Thermal Touchscreen Gloves (various) $4",
+      "url": "https://slickdeals.net/f/20607327-tavaleu-women-s-knit-thermal-touchscreen-gloves-various-colors-3-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 4.0,
+      "published": "Wed, 30 Dec 2026 21:39:14 +0000",
+      "seen": "2026-12-30T23:40:11.800640+00:00"
+    },
+    {
+      "title": "Roundtrip Airfare: New York, NY (JFK) to Punta Cana, Dominican Republic (PUJ) from $266 (Travel Jan-Feb 2027)",
+      "url": "https://slickdeals.net/f/20603829-roundtrip-airfare-new-york-ny-jfk-to-punta-cana-dominican-republic-puj-from-266-travel-jan-feb-2027?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 266.0,
+      "published": "Wed, 30 Dec 2026 21:43:07 +0000",
+      "seen": "2026-12-30T23:40:11.800626+00:00"
+    },
+    {
+      "title": "10' Ainfox Offset Cantilever Patio Umbrella w/ Cross Base & w/ 360° Rotation $75 + Free S&H",
+      "url": "https://slickdeals.net/f/20608758-ainfox-10-offset-cantilever-patio-umbrella-w-360-rotation-5-level-tilt-upf-50-canopy-khaki-75-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 75.0,
+      "published": "Wed, 30 Dec 2026 21:47:02 +0000",
+      "seen": "2026-12-30T23:40:11.800611+00:00"
+    },
+    {
+      "title": "MIXXIDEA Double Chamber Cedar Wood Outdoor Bat House (11\" x 3.5\" x 15\", Black) $13.50",
+      "url": "https://slickdeals.net/f/20605725-bat-house-bat-box-double-chamber-outdoor-nursery-w-promo-code-13-49-w-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 13.5,
+      "published": "Wed, 30 Dec 2026 21:47:24 +0000",
+      "seen": "2026-12-30T23:40:11.800594+00:00"
+    },
+    {
+      "title": "Select Accts: Nutricost Micronized Creatine Monohydrate Powder: 500g $12.10, 1kg $23.60 w/ S&S",
+      "url": "https://slickdeals.net/f/20602860-1-kg-nutricost-creatine-monohydrate-powder-various-sizes-23-59-w-s-s?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 12.1,
+      "published": "Wed, 30 Dec 2026 21:57:01 +0000",
+      "seen": "2026-12-30T23:40:11.800580+00:00"
+    },
+    {
+      "title": "Carhartt Insulated Lunch Cooler (Brown or Gravel) $18.25",
+      "url": "https://slickdeals.net/f/20608362-carhartt-insulated-lunch-cooler-brown-or-gravel-18-26-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 18.25,
+      "published": "Wed, 30 Dec 2026 22:00:03 +0000",
+      "seen": "2026-12-30T23:40:11.800563+00:00"
+    },
+    {
+      "title": "Baseus Picogo 20000mAh 45W Portable Power Bank w/ Built-in 45W USB-C Cable $21 & More",
+      "url": "https://slickdeals.net/f/20608173-baseus-picogo-20000mah-45w-portable-power-bank-w-built-in-45w-usb-c-cable-21-more-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 21.0,
+      "published": "Wed, 30 Dec 2026 22:01:07 +0000",
+      "seen": "2026-12-30T23:40:11.800549+00:00"
+    },
+    {
+      "title": "Scarlet Darkness Women's Mesh Maxi Dress w/ Ruched Waist $16 + Free S&H",
+      "url": "https://slickdeals.net/f/20563344-scarlet-darkness-women-s-mesh-maxi-dress-ruched-waist-wedding-guest-dresses-15-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 16.0,
+      "published": "Wed, 30 Dec 2026 22:10:39 +0000",
+      "seen": "2026-12-30T23:40:11.800534+00:00"
+    },
+    {
+      "title": "2-Pk 3.3' Amasuki Magnetic Fast Chargers for Apple Watch $5 + Free S&H w/ Prime",
+      "url": "https://slickdeals.net/f/20607438-4-99-amasuki-2-pack-magnetic-fast-chargers-for-apple-watch-3-3ft-usb-charging-cables-at-woot?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Saat",
+      "price": 5.0,
+      "published": "Wed, 30 Dec 2026 22:27:44 +0000",
+      "seen": "2026-12-30T23:40:11.800517+00:00"
+    },
+    {
+      "title": "12L HINTON Stainless Steel Dog Water Fountain w/ 1 Filter & 4-Stage Filtration $25 & More",
+      "url": "https://slickdeals.net/f/20608203-12l-hinton-stainless-steel-dog-water-fountain-w-1-filter-4-stage-filtration-large-dogs-24-99-more-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 25.0,
+      "published": "Wed, 30 Dec 2026 22:46:11 +0000",
+      "seen": "2026-12-30T23:40:11.800506+00:00"
+    },
+    {
+      "title": "447-Pc LEGO NINJAGO 15th Anniversary Character Display $36 + Free S&H",
+      "url": "https://slickdeals.net/f/20606862-447-piece-lego-ninjago-15th-anniversary-character-display-35-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Oyuncak",
+      "price": 36.0,
+      "published": "Wed, 30 Dec 2026 22:49:49 +0000",
+      "seen": "2026-12-30T23:40:11.800491+00:00"
+    },
+    {
+      "title": "Merrell Men's Moab Speed 2 Jelly Shoes (Neon Green, Limited Sizes) $52.20 + Free S&H on $75+",
+      "url": "https://slickdeals.net/f/20605257-merrell-men-s-moab-speed-2-jelly-neon-green-52-19-free-shipping-orders-75?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Ayakkabı",
+      "price": 52.2,
+      "published": "Wed, 30 Dec 2026 23:01:36 +0000",
+      "seen": "2026-12-30T23:40:11.800484+00:00"
+    },
+    {
+      "title": "Sally Hansen Instadri Nail Enamel (Go Garnet) $2 + Free S&H w/ Prime",
+      "url": "https://slickdeals.net/f/20606235-sally-hansen-insta-dri-nail-polish-go-garnet-1-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 2.0,
+      "published": "Wed, 30 Dec 2026 23:14:12 +0000",
+      "seen": "2026-12-30T23:40:11.800473+00:00"
+    },
+    {
+      "title": "47mm Garmin fēnix E Multisport GPS Smartwatch (Slate Gray Steel w/ Black Band) $350 & More + Free S&H",
+      "url": "https://slickdeals.net/f/20608791-47mm-garmin-fenix-e-amoled-watch-350-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Saat",
+      "price": 350.0,
+      "published": "Wed, 30 Dec 2026 23:26:57 +0000",
+      "seen": "2026-12-30T23:40:11.800456+00:00"
+    },
+    {
+      "title": "It Takes Two (PS4 / PS5) $20",
+      "url": "https://slickdeals.net/f/20604027-it-takes-two-ps5-ps4-physical-19-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 20.0,
+      "published": "Wed, 30 Dec 2026 23:28:06 +0000",
+      "seen": "2026-12-30T23:40:11.800439+00:00"
+    },
+    {
+      "title": "Bosch Bulldog 18V Dry Concrete Dust Collector w/ HEPA Filter (Bare Tool) $79 + Free S&H",
+      "url": "https://slickdeals.net/f/20602140-bosch-bulldog-18v-cordless-dry-concrete-dust-extractor-w-hepa-filter-gde18v-26dn-79-free-store-pickup-at-lowe-s-or-free-shipping-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
+      "source": "Slickdeals",
+      "category": "Diğer",
+      "price": 79.0,
+      "published": "Wed, 30 Dec 2026 23:38:05 +0000",
+      "seen": "2026-12-30T23:40:11.800411+00:00"
+    },
+    {
+      "title": "Here’s 225 of the best iOS game deals you can play over the holidays this year",
+      "url": "https://9to5toys.com/2026/12/25/app-store-deals-final-fantasy-iii-3d-remake/",
+      "source": "9to5Toys",
+      "category": "Diğer",
+      "price": null,
+      "published": "Fri, 25 Dec 2026 09:53:45 +0000",
+      "seen": "2026-12-30T17:03:50.639691+00:00"
     },
     {
       "title": "Nike Big Kids'  Air Max Phoenix x LEGO Collection Shoes (Gold/Black/Silver/Pink) $63 + Free S&H",
@@ -5168,240 +5402,6 @@
       "price": 750.0,
       "published": "Thu, 24 Dec 2026 18:42:04 +0000",
       "seen": "2026-12-24T18:48:56.582144+00:00"
-    },
-    {
-      "title": "1500W Dash Everyday 23L Air Fryer Toaster Oven (Black) $39.85 + Free S&H",
-      "url": "https://slickdeals.net/f/20568912-dash-23l-air-fryer-toaster-oven-black-39-84-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 39.85,
-      "published": "Thu, 24 Dec 2026 18:42:13 +0000",
-      "seen": "2026-12-24T18:48:56.582121+00:00"
-    },
-    {
-      "title": "Habit Burger & Grill: Grilled Chicken Sandwich Free w/ Any $8+ Purchase (Valid thru 12/29/26)",
-      "url": "https://slickdeals.net/f/20580198-habit-burger-free-grilled-chicken-sandwich-with-any-8-order-app-order?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 8.0,
-      "published": "Thu, 24 Dec 2026 18:47:48 +0000",
-      "seen": "2026-12-24T18:48:56.582078+00:00"
-    },
-    {
-      "title": "10' Anker Bio-Nylon USB-C to Lighting Cable (Green) $9 + Free S&H w/ Prime",
-      "url": "https://slickdeals.net/f/20581644-10-anker-bio-nylon-usb-c-to-lightning-cable-8-99-free-shipping-w-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Elektronik",
-      "price": 9.0,
-      "published": "Thu, 24 Dec 2026 04:56:39 +0000",
-      "seen": "2026-12-24T10:29:51.697903+00:00"
-    },
-    {
-      "title": "6-Pk 8-Oz Better Than Bouillon Seasoned Vegetable Base $14.80",
-      "url": "https://slickdeals.net/f/20574876-6-pack-8-oz-better-than-bouillon-seasoned-vegetable-base-14-79-2-47-each-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 14.8,
-      "published": "Thu, 24 Dec 2026 05:03:01 +0000",
-      "seen": "2026-12-24T10:29:51.697892+00:00"
-    },
-    {
-      "title": "Klein Tools MODbox Folding Work Bench $100 + Free S&H",
-      "url": "https://slickdeals.net/f/20551845-klein-tools-modbox-folding-work-bench-100-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 100.0,
-      "published": "Thu, 24 Dec 2026 05:24:51 +0000",
-      "seen": "2026-12-24T10:29:51.697865+00:00"
-    },
-    {
-      "title": "Milwaukee M18 FUEL 500 CFM Cordless Blower (Bare Tool) $109 + Free S&H $150+",
-      "url": "https://slickdeals.net/f/20578938-milwaukee-m18-fuel-cordless-blower-bare-tool-3017-20-109-at-fasteners-inc?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 109.0,
-      "published": "Thu, 24 Dec 2026 05:34:38 +0000",
-      "seen": "2026-12-24T10:29:51.697851+00:00"
-    },
-    {
-      "title": "$50 Banana Republic eGift Card (Email Delivery) $38",
-      "url": "https://slickdeals.net/f/20580648-38-banana-republic-50-gift-card-email-delivery-newegg-redeem-at-old-navy-gap-athleta-and-more?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 50.0,
-      "published": "Thu, 24 Dec 2026 05:37:18 +0000",
-      "seen": "2026-12-24T10:29:51.697836+00:00"
-    },
-    {
-      "title": "Cooler Master MWE Gold 850W V3 Fully Modular ATX 3.1 Power Supply $68.30 + Free S&H",
-      "url": "https://slickdeals.net/f/20566752-850w-cooler-master-mwe-gold-v3-fully-modular-atx-3-1-power-supply-67-09-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 68.3,
-      "published": "Thu, 24 Dec 2026 06:14:49 +0000",
-      "seen": "2026-12-24T10:29:51.697821+00:00"
-    },
-    {
-      "title": "JBL Flip 7 Portable Bluetooth Speaker (Purple) $69.95 + Free S&H w/ Prime",
-      "url": "https://slickdeals.net/f/20581665-jbl-flip-7-portable-bluetooth-speaker-purple-69-97-free-shipping-w-prime?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Elektronik",
-      "price": 69.95,
-      "published": "Thu, 24 Dec 2026 06:14:53 +0000",
-      "seen": "2026-12-24T10:29:51.697794+00:00"
-    },
-    {
-      "title": "Tractor Supply Co: 3-Pc JobSmart Step Drill Set $5 + Free Pickup",
-      "url": "https://slickdeals.net/f/20580594-jobsmart-3-pc-step-drill-set-4-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 5.0,
-      "published": "Thu, 24 Dec 2026 06:28:40 +0000",
-      "seen": "2026-12-24T10:29:51.697782+00:00"
-    },
-    {
-      "title": "Columbia Men’s Glennaker Lake II Rain Jacket (Black/City Grey) $31.50",
-      "url": "https://slickdeals.net/f/20553567-columbia-men-s-glennaker-lake-ii-rain-jacket-black-city-grey-31-50?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Giyim",
-      "price": 31.5,
-      "published": "Thu, 24 Dec 2026 06:48:03 +0000",
-      "seen": "2026-12-24T10:29:51.697767+00:00"
-    },
-    {
-      "title": "Melissa & Doug Top & Bake Pizza Counter Play Set $14.70 + Free S&H",
-      "url": "https://slickdeals.net/f/20579577-melissa-doug-top-bake-pizza-counter-play-set-14-70-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 14.7,
-      "published": "Thu, 24 Dec 2026 07:01:59 +0000",
-      "seen": "2026-12-24T10:29:51.697752+00:00"
-    },
-    {
-      "title": "ECO-WORTHY 5KW 48V Split Phase 120V/220V Solar Inverter $401.40 + Free S/H",
-      "url": "https://slickdeals.net/f/20580798-eco-worthy-5kw-48v-split-phase-120v-220v-solar-inverter-401-39-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 401.4,
-      "published": "Thu, 24 Dec 2026 07:12:16 +0000",
-      "seen": "2026-12-24T10:29:51.697735+00:00"
-    },
-    {
-      "title": "Bose QuietComfort Wireless Bluetooth Over-Ear ANC Headphones (Moonlight Grey) $124.90 + Free S&H",
-      "url": "https://slickdeals.net/f/20582325-bose-quietcomfort-wireless-bluetooth-over-ear-anc-headphones-moonlight-grey-124-90-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Elektronik",
-      "price": 124.9,
-      "published": "Thu, 24 Dec 2026 07:35:15 +0000",
-      "seen": "2026-12-24T10:29:51.697720+00:00"
-    },
-    {
-      "title": "Costco Members: Nike Men's V5 RNR Shoe (2 Colors) $29.95 + Free S&H",
-      "url": "https://slickdeals.net/f/20581893-costco-members-nike-men-s-v5-rnr-shoe-29-97-fs?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Giyim",
-      "price": 29.95,
-      "published": "Thu, 24 Dec 2026 07:45:49 +0000",
-      "seen": "2026-12-24T10:29:51.697707+00:00"
-    },
-    {
-      "title": "Bosch PROFACTOR 18V Cordless 12\" Dual-Bevel Sliding Miter Saw (Tool Only) $329 + Free S&H & More",
-      "url": "https://slickdeals.net/f/20581821-bosch-profactor-18v-12-dual-bevel-slide-miter-saw-tool-only-329-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 329.0,
-      "published": "Thu, 24 Dec 2026 07:50:04 +0000",
-      "seen": "2026-12-24T10:29:51.697695+00:00"
-    },
-    {
-      "title": "Dave the Diver: Ichiban's Holiday Content Pack (Nintendo Switch Digital Download) $1 & More",
-      "url": "https://slickdeals.net/f/20573394-dave-the-diver-ichiban-s-holiday-content-pack-nintendo-switch-digital-download-0-97?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 1.0,
-      "published": "Thu, 24 Dec 2026 08:05:19 +0000",
-      "seen": "2026-12-24T10:29:51.697679+00:00"
-    },
-    {
-      "title": "Zalman Cubix mATX ITX Heavy Duty Steel Computer Case (Black) $30 + Free S&H",
-      "url": "https://slickdeals.net/f/20576487-zalman-cubix-micro-atx-mini-itx-sff-pc-case-black-29-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 30.0,
-      "published": "Thu, 24 Dec 2026 08:06:02 +0000",
-      "seen": "2026-12-24T10:29:51.697662+00:00"
-    },
-    {
-      "title": "New Super Lucky's Tale (Nintendo Switch Digital Download) $3",
-      "url": "https://slickdeals.net/f/20579274-new-super-lucky-s-tale-nintendo-switch-digital-2-99?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 3.0,
-      "published": "Thu, 24 Dec 2026 08:08:01 +0000",
-      "seen": "2026-12-24T10:29:51.697643+00:00"
-    },
-    {
-      "title": "Select Amazon Accts: 8-Pk 200-Sheets Kleenex Trusted Care 2-Ply Facial Tissues $10.50 w/ S&S",
-      "url": "https://slickdeals.net/f/20572671-sns-ac-10-49-or-8-74-8-pack-200-sheets-kleenex-trusted-care-facial-tissues-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 10.5,
-      "published": "Thu, 24 Dec 2026 08:18:38 +0000",
-      "seen": "2026-12-24T10:29:51.697623+00:00"
-    },
-    {
-      "title": "Hades $6.25 or Hades II (Nintendo Switch 1/2 or PCDD/Steam) $18",
-      "url": "https://slickdeals.net/f/20580258-hades-6-24-hades-ii-18-nintendo-steam-digital-downloads?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 6.25,
-      "published": "Thu, 24 Dec 2026 09:01:00 +0000",
-      "seen": "2026-12-24T10:29:51.697601+00:00"
-    },
-    {
-      "title": "Paramount Unwrap A Bundle Mix/Match (4K/HD Digital Films) 10 for $12 or Less & Many More",
-      "url": "https://slickdeals.net/f/20577630-fanflix-10-paramount-digital-movies-for-10-8?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 12.0,
-      "published": "Thu, 24 Dec 2026 09:16:10 +0000",
-      "seen": "2026-12-24T10:29:51.697587+00:00"
-    },
-    {
-      "title": "4-Pk Porolir 8.5\"x6.1\" Outdoor Faucet Covers for Winter Protection (Black) $8.50",
-      "url": "https://slickdeals.net/f/20580579-4-pack-porolir-outdoor-faucet-covers-for-winter-8-5-x-6-1-black-8-49-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 8.5,
-      "published": "Thu, 24 Dec 2026 09:36:08 +0000",
-      "seen": "2026-12-24T10:29:51.697571+00:00"
-    },
-    {
-      "title": "Men's Nike Air Max 270 Premium Running Shoes (Tattoo/Metallic Silver/Taupe Grey) $86.65 + Free S&H",
-      "url": "https://slickdeals.net/f/20573934-nike-men-s-air-max-270-premium-shoes-tattoo-metallic-silver-taupe-grey-86-67-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Giyim",
-      "price": 86.65,
-      "published": "Thu, 24 Dec 2026 09:42:12 +0000",
-      "seen": "2026-12-24T10:29:51.697554+00:00"
-    },
-    {
-      "title": "eufy C37 Security eufyCam 2K Wireless Outdoor Camera (SoloCam) $60 & More + Free S&H",
-      "url": "https://slickdeals.net/f/20568228-eufy-eufycam-c37-wireless-outdoor-security-camera-solar-panel-60-more-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 60.0,
-      "published": "Thu, 24 Dec 2026 10:22:59 +0000",
-      "seen": "2026-12-24T10:29:51.697539+00:00"
-    },
-    {
-      "title": "Hellblade II: Senua's Saga (PS5 Digital Download) $12.50",
-      "url": "https://slickdeals.net/f/20567544-12-49-hellblade-ii-senua-s-saga-ps5-digital-download-at-playstation-store?utm_source=rss&utm_content=fp&utm_medium=RSS2",
-      "source": "Slickdeals",
-      "category": "Diğer",
-      "price": 12.5,
-      "published": "Thu, 24 Dec 2026 10:23:38 +0000",
-      "seen": "2026-12-24T10:29:51.697491+00:00"
     }
   ]
 }
